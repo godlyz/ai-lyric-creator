@@ -14,46 +14,42 @@
     {
       "id": "how-it-works",
       "title": "How it counts",
-      "body": "The counter reads each line on its own, so a verse and a chorus are measured separately rather than as one block.",
+      "body": "The counter reads each line on its own, so a verse and a chorus are measured separately rather than as one block. Everything runs in your browser as you work.",
       "steps": [
         {
           "title": "Paste your lines",
-          "body": "Put in a verse, a chorus or a whole draft, one line per row. Keep the section tags if you have them; the count works with or without [Verse] and [Chorus] markers."
+          "body": "Put in a verse, a chorus or a whole draft, one line per row. Lines in square brackets such as [Verse 1] stay as headings on the sheet and are not counted; the Load sample link fills the box with a four-line chorus you can replace."
         },
         {
-          "title": "Read the count on each line",
-          "body": "Every line shows its number of syllables. A short line in a long-chorus song stands out at a glance, before you sing it and run out of breath."
+          "title": "Pick the target",
+          "body": "Choose the genre your song is in: Pop and Rock aim at 8 syllables a line, Country at 9, Rap at 12. Changing the genre re-marks every line at once, so the same verse can be checked against a different melody."
         },
         {
-          "title": "Check the rhyme markers",
-          "body": "Lines that share an ending sound carry the same marker, so you can see whether your rhyme scheme holds across the verse or breaks on line three."
+          "title": "Read the count and the letter",
+          "body": "Press Count syllables and each line comes back with its syllable number and a rhyme letter. Lines that end on the same sound share a letter, so your scheme (AABB, ABAB) is visible as a pattern."
         },
         {
           "title": "Fix the flagged lines",
-          "body": "A line off the target count is flagged. Trim a word or swap one to bring it back, or let the [AI Lyric Creator](/) propose three alternatives that keep the meaning and the rhyme."
+          "body": "A line off the target is flagged 1 short or 1 over, with the real difference. Trim a word or swap one and count again, or let the [AI Lyric Creator](/) propose three alternatives that keep the meaning and the rhyme."
         }
       ]
     },
     {
       "id": "marks",
       "title": "What the marks mean",
-      "body": "Four things appear beside your text. Each one answers a different question about the line.",
+      "body": "Three marks appear beside your text. Each one answers a different question about the line.",
       "items": [
         {
           "title": "Syllable count",
-          "body": "The number of beats a line holds when spoken. Matching counts across paired lines is what makes a verse chorus bridge sit evenly on the same melody."
+          "body": "The number of beats a line holds when spoken. Matching counts across paired lines is what makes a verse, chorus and bridge sit evenly on the same melody. Words are looked up in the CMU Pronouncing Dictionary; a word it does not know is counted by its vowels."
         },
         {
           "title": "Rhyme marker",
-          "body": "A letter or symbol shared by lines with the same ending sound. Looking at the markers as a pattern shows your rhyme scheme, such as AABB or ABAB."
-        },
-        {
-          "title": "Stressed syllables",
-          "body": "Not every syllable lands with equal weight. A line with the same count can still feel longer if it holds more stressed syllables, so sing it once before trusting the number alone."
+          "body": "A letter shared by lines with the same ending sound. Looking at the markers as a pattern shows your rhyme scheme, such as AABB or ABAB. A line whose ending matches no other line keeps its own letter."
         },
         {
           "title": "Off-target flag",
-          "body": "The mark for a line longer or shorter than the genre's usual line. It is a prompt to look, not a rule: a deliberately short last line is often the hook."
+          "body": "The red mark for a line longer or shorter than the genre's target, saying by how much. It is a prompt to look, not a rule: a deliberately short last line is often the hook."
         }
       ]
     },
@@ -72,7 +68,7 @@
         },
         {
           "title": "No melody",
-          "body": "It does not read audio or detect tempo. It works from the words you type or paste."
+          "body": "It does not read audio or detect tempo. It works from the words you type or paste, and it does not mark stressed syllables: two lines with the same count can still feel different in the mouth, so sing them once."
         },
         {
           "title": "What is not uploaded",
@@ -118,7 +114,7 @@
     },
     {
       "question": "Does the syllable counter detect rhyme?",
-      "answer": "Yes. Lines that share an ending sound get the same marker, so the rhyme scheme is visible as a pattern. Lines with no matching ending stay unmarked."
+      "answer": "Yes. Lines that share an ending sound get the same marker, so the rhyme scheme is visible as a pattern. Lines with no matching ending keep a letter of their own."
     },
     {
       "question": "Is the syllable counter free?",

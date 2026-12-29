@@ -14,46 +14,46 @@
     {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "The tool does two jobs: it writes the draft, then it measures every line the way a singer would. Both happen without an account.",
+      "body": "The tool does two jobs on your own device: it writes the draft, then it measures every line the way a singer would. Neither needs an account.",
       "steps": [
         {
           "title": "Give it something real",
-          "body": "Choose a genre and type a topic. Then add one or two details from your own life: a street, a time of day, the thing someone always said. Specific details keep the draft away from the rhymes every love song already uses."
+          "body": "Pick one of four genres (Pop, Country, Rap or Rock), type a topic and add one or two details from your own life: a street, a time of day, the thing someone always said. The details are placed into the lines themselves, so two writers with the same topic get different drafts."
         },
         {
-          "title": "Read the tagged draft",
-          "body": "The result arrives with its song structure labelled, so you can see where the verse ends and the hook begins. Each line carries a number and a letter: the syllables in it and the rhyme sound it ends on."
+          "title": "Press Create lyrics",
+          "body": "The draft appears at once as a song sheet: [Verse 1], [Chorus], [Verse 2], [Bridge] and a closing [Chorus]. Change the genre or the details and press again for a new take on the same idea; nothing you type leaves your browser."
+        },
+        {
+          "title": "Read the margin",
+          "body": "Every line carries a pencil-grey syllable count and a rhyme letter. The letters repeat where line endings share a sound, so the sheet shows your rhyme scheme at a glance."
         },
         {
           "title": "Fix the flagged lines",
-          "body": "A line marked as off target has too many or too few syllables for the genre you picked. Syllables are counted from a public pronouncing dictionary, the [CMU Pronouncing Dictionary](https://npm.im/package/syllables), the way a word sounds when sung, not the way it is spelled. Shorten the line or swap a word until the mark clears."
-        },
-        {
-          "title": "Rewrite one line at a time",
-          "body": "With a paid plan, pick any line and get three alternatives that keep its meaning and its rhyme, each with its own syllable count. This line by line rewrite is how a draft turns into words you would actually sing."
+          "body": "A red mark beside a count means the line is off the genre's target: 8 syllables for Pop and Rock, 9 for Country, 12 for Rap. Shorten the line or swap a word until the mark clears. To let the tool do it, click the line."
         }
       ]
     },
     {
       "id": "example",
       "title": "What a checked chorus looks like",
-      "body": "Here is a four-line hook as the tool shows it, with a target of eight syllables a line. Two lines miss the target and are flagged.",
+      "body": "The counter on the [syllable counter](/syllable-counter/) page returns these marks for a four-line hook with a target of eight syllables. Two lines miss the target and are flagged.",
       "items": [
         {
-          "title": "You learned my coffee order first (8, A)",
-          "body": "On target. The rhyme marker is A because the line ends in the -irst sound."
+          "title": "You learned my coffee order first",
+          "body": "8 syllables, marked A: on target, and the line ends in the -irst sound."
         },
         {
-          "title": "Neon on a Tuesday night (7, B)",
-          "body": "Flagged: one syllable short. Keep the image, add a word. Three rewrites came back: \"We were neon on a Tuesday night\" (8), \"Neon hummed through a Tuesday night\" (8) and \"Streetlight neon on a Tuesday night\" (9, flagged again)."
+          "title": "Neon on a Tuesday night",
+          "body": "7 syllables, marked B: flagged 1 short. Keep the image and add a word, or use one of the line's alternatives, such as \"We were neon on a Tuesday night\" (8)."
         },
         {
-          "title": "Before I ever said a word (8, A)",
-          "body": "On target. \"Word\" against \"first\" is a slant rhyme: close enough to land, not an exact match, which is what most writers use in a chorus."
+          "title": "Before I ever said a word",
+          "body": "8 syllables, marked A: on target. \"Word\" against \"first\" is a slant rhyme, close enough to land, which is what most writers use in a chorus."
         },
         {
-          "title": "Now your name is what I order first (9, A)",
-          "body": "Flagged: one syllable over. Sung quickly it can still work, which is why the flag is a prompt and not a verdict."
+          "title": "Now your name is what I order first",
+          "body": "9 syllables, marked A: flagged 1 over. Sung quickly it can still work, which is why the flag is a prompt and not a verdict."
         }
       ]
     },
@@ -76,7 +76,7 @@
         },
         {
           "title": "Line length",
-          "body": "Each genre has its own target count. Every line is measured against the number that belongs to the genre you chose."
+          "body": "Each genre has its own target count. Every line is measured against the number that belongs to the genre you chose, in your browser from a built-in word list; a word the list does not hold is counted by its vowel groups."
         }
       ]
     },
@@ -86,12 +86,12 @@
       "body": "The free version is honest about its edges so you know what you are holding.",
       "items": [
         {
-          "title": "It is written by a small model",
-          "body": "The free draft comes from a writing model that downloads to your browser the first time and then runs there. Its lines are plainer than a cloud model's, and the first run takes a moment. A desktop with a recent browser such as Chrome or Edge works best."
+          "title": "Its lines are assembled, not imagined",
+          "body": "The free draft is built on your device from line patterns shaped for the genre you chose, filled with your topic and details. The lines are plain and singable, but a turn of phrase only a writer would find is yours to add. The stronger cloud model is part of the [paid plans](/pricing/)."
         },
         {
           "title": "It writes in English only",
-          "body": "Give it an English topic and you get an English lyric."
+          "body": "Give it an English topic and you get an English lyric. Other languages are not supported."
         },
         {
           "title": "Copy and export",
@@ -99,7 +99,7 @@
         },
         {
           "title": "Rewrites and the stronger model are paid",
-          "body": "Songwriter adds a stronger cloud model and the three-version rewrites. It costs $3.99 for your first month, then $7.99 a month. Each cloud generation sends your topic and details to the site's server; the free draft never leaves your device."
+          "body": "Songwriter adds the cloud model and three-version line rewrites. It costs $3.99 for your first month, then $7.99 a month. Each cloud generation sends your topic and details to the site's server; the free draft never leaves your device."
         }
       ]
     },
@@ -127,11 +127,11 @@
   "faq": [
     {
       "question": "Does AI Lyric Creator write rap lyrics?",
-      "answer": "Yes. Pick rap as the genre and the draft comes with long verses, a short hook and a rhyme scheme that fits. Every bar shows its syllable count, and bars that run over or under rap's target are flagged. Three-version line rewrites are part of the [paid plans](/pricing/)."
+      "answer": "Yes. Pick rap as the genre and the draft comes with long verses, a short hook and a rhyme scheme that fits. Every bar shows its syllable count, and bars that run over or under rap's target of 12 are flagged. Three-version line rewrites are part of the [paid plans](/pricing/)."
     },
     {
       "question": "A line is flagged. Do I have to change it?",
-      "answer": "No. The flag means the line has a different syllable count from the genre's target. Sing it once. If it fits the melody, keep it. If you stumble, shorten it or pick one of the three rewrites."
+      "answer": "No. The flag means the line has a different syllable count from the genre's target. Sing it once. If it fits the melody, keep it. If you stumble, shorten it yourself or click the line for alternatives."
     },
     {
       "question": "Can I check lines I wrote myself?",
