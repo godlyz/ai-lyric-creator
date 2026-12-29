@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useOperationTag } from "@/lib/operation-tag";
 import { ToolFrame, Fields, Field } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
 import { fill } from "@/lib/ui-strings";
@@ -12,6 +13,7 @@ type Props = { t: UiStrings; initial: string; initialGenre: string; sample: stri
 type Row = { tag: string | null; text: string; syllables: number; rhyme: string | null; flag: string | null };
 
 export default function SyllableCounterTool({ t, initial, initialGenre, sample }: Props) {
+  const opRef = useOperationTag();
   const [text, setText] = useState(initial);
   const [genreId, setGenreId] = useState(initialGenre);
   const genre = GENRES.find((g) => g.id === genreId) ?? null;
@@ -31,7 +33,8 @@ export default function SyllableCounterTool({ t, initial, initialGenre, sample }
       className="al-tool"
       input={
         <div className="al-input">
-          <Fields>
+          <span ref={opRef} hidden />
+      <Fields>
             <Field label={t.scLinesLabel} htmlFor="sc-lines">
               <textarea
                 id="sc-lines"

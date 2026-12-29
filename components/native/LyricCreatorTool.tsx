@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { ToolFrame, Fields, Field, PrimaryAction } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
 import { fill } from "@/lib/ui-strings";
+import { useOperationTag } from "@/lib/operation-tag";
 import { GENRES, genreTarget, isGenre, analyseDraft } from "@/lib/lyrics/genres";
 import { writeDraft, type DraftLine } from "@/lib/lyrics/draft";
 import { countSyllables } from "@/lib/lyrics/syllables";
@@ -34,6 +35,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   const [copied, setCopied] = useState(false);
   const topicRef = useRef<HTMLInputElement>(null);
   const timers = useRef<number[]>([]);
+  const opRef = useOperationTag();
   const genre = isGenre(genreId) ? genreId : "Pop";
   const target = genreTarget(genre);
   const ready = topic.trim().length > 0;
@@ -180,20 +182,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
       label={t.lcToolLabel}
       state={state}
       className="al-tool al-lyric"
-      options={
-        <Fields>
-          <Field label={t.lcDetailsLabel} htmlFor="lc-details" className="al-details">
-            <input
-              id="lc-details"
-              data-tool-input="details"
-              type="text"
-              value={details}
-              placeholder={t.lcDetailsPlaceholder}
-              onChange={(e) => setDetails(e.target.value)}
-            />
-          </Field>
-        </Fields>
-      }
+      options={<span ref={opRef} hidden />}
       optionsLabel={t.lcMoreOptions}
       input={
         <div className="al-input">
@@ -220,6 +209,16 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
                   </option>
                 ))}
               </select>
+            </Field>
+            <Field label={t.lcDetailsLabel} htmlFor="lc-details" className="al-details">
+              <input
+                id="lc-details"
+                data-tool-input="details"
+                type="text"
+                value={details}
+                placeholder={t.lcDetailsPlaceholder}
+                onChange={(e) => setDetails(e.target.value)}
+              />
             </Field>
           </Fields>
           <div className="al-start">

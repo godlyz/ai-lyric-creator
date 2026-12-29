@@ -30,6 +30,7 @@ export function Brand({ config }: { config: SiteConfig }) {
 
 export function SiteHeader({ config, currentPath }: ChromeProps) {
   const pathname = currentPath ?? usePathname() ?? "/";
+  const home = pathname.replace(/\/$/, "") || "/";
   const links: { label: string; href: string }[] = [
     ...config.nav,
     { label: "Contact", href: "/contact/" },

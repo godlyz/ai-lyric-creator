@@ -13,7 +13,7 @@
       "label": "Start Songwriter monthly",
       "href": "/pricing/",
       "primary": true,
-      "action": "checkout",
+      "action": "start",
       "product": "songwriter",
       "provider": "stripe"
     },
@@ -21,7 +21,7 @@
       "label": "Start Songwriter yearly",
       "href": "/pricing/",
       "primary": true,
-      "action": "checkout",
+      "action": "start",
       "product": "songwriter-yearly",
       "provider": "stripe"
     },
@@ -29,7 +29,7 @@
       "label": "Start Studio monthly",
       "href": "/pricing/",
       "primary": true,
-      "action": "checkout",
+      "action": "start",
       "product": "studio",
       "provider": "stripe"
     },
@@ -37,7 +37,7 @@
       "label": "Start Studio yearly",
       "href": "/pricing/",
       "primary": true,
-      "action": "checkout",
+      "action": "start",
       "product": "studio-yearly",
       "provider": "stripe"
     },
@@ -45,7 +45,7 @@
       "label": "Buy 100 credits",
       "href": "/pricing/",
       "primary": true,
-      "action": "checkout",
+      "action": "start",
       "product": "credits-100",
       "provider": "stripe"
     }
