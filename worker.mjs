@@ -19,6 +19,8 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import { handleSiteApi } from "./backend/lyric-api.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -202,6 +204,21 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // The site's own API and the sign-in kit answer before the static pages.
+    if (new URL(request.url).pathname.startsWith("/api/")) {
+      const apiHeaders = (response) => {
+        const h = new Headers(response.headers);
+        h.set("X-Content-Type-Options", "nosniff");
+        h.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+        if (env.SHIPSITE_ENVIRONMENT === "preview") h.set("X-Robots-Tag", "noindex, nofollow");
+        if (env.CF_VERSION_METADATA?.id) h.set("X-Shipsite-Worker-Version", env.CF_VERSION_METADATA.id);
+        return new Response(response.body, { status: response.status, statusText: response.statusText, headers: h });
+      };
+      const auth = await import("./lib/shipsite-auth.mjs").then((m) => m.handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID })).catch(() => null);
+      if (auth) return apiHeaders(auth);
+      const site = await handleSiteApi(request, env, ctx);
+      if (site) return apiHeaders(site);
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

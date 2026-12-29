@@ -1,54 +1,118 @@
 // The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// Page copy lives in content/*.json; a client tool receives uiStringsFor(language).
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
+  // chrome
+  menuLabel: "Menu",
+  navContact: "Contact",
+  skip: "Skip to content",
 
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
+  // syllable counter
+  scToolLabel: "Syllable counter",
+  scLinesLabel: "Your lyric, one line per row",
+  scLinesPlaceholder: "I walk the empty street at night",
+  scGenreLabel: "Target syllables per line",
+  scGenreAuto: "No target, just count",
+  scGenreOption: "{genre} · {n} syllables",
+  scResultLabel: "Counted lines",
+  scEmpty: "Your lines appear here with their syllable count and rhyme letter.",
+  scSummary: "{lines} lines · {off} off target",
+  scSummaryAll: "{lines} lines · all on target",
+  scClear: "Clear",
+  scSample: "Try a sample",
+  scShort: "{n} short",
+  scOver: "{n} over",
+  scSyllables: "{n} syllables",
+  scTag: "Section tag",
 
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
+  // lyric creator
+  lcToolLabel: "Lyric writer",
+  lcTopicLabel: "What is the song about?",
+  lcTopicPlaceholder: "Missing the last bus home",
+  lcGenreLabel: "Genre",
+  lcDetailsLabel: "One or two real details (optional)",
+  lcDetailsPlaceholder: "the 7 bus, Grandma's blue kettle",
+  lcStart: "Write my draft",
+  lcNotReady: "Add a topic to start",
+  lcAgain: "Write another draft",
+  lcWorking: "Writing your draft…",
+  lcProgress: "Draft progress",
+  lcResultLabel: "Your draft",
+  lcLineButton: "Rewrite this line: {line}",
+  lcAltsTitle: "Three alternatives",
+  lcAltsClose: "Close alternatives",
+  lcAltUse: "Use this line",
+  lcAltShort: "{n} short of target",
+  lcAltOver: "{n} over target",
+  lcAltOn: "on target",
+  lcRewriting: "Writing three alternatives…",
+  lcRewriteNone: "No shorter alternative keeps this line's last word. Edit it by hand, or try a longer line.",
+  lcRewriteError:"The alternatives did not come back. Your draft is unchanged. Try again.",
+  lcRetry: "Try again",
+  lcUpgradeTitle: "Want three stronger takes on every line?",
+  lcUpgradeBullet1: "Cloud-model rewrites of any line, right on the sheet",
+  lcUpgradeBullet2: "Full drafts from the same stronger model",
+  lcUpgradeBullet3: "Export as .txt, PDF or MIDI",
+  lcUpgradeButton: "Get Songwriter — $3.99/month",
+  lcUpgradeTerms: "Cancel anytime.",
+  lcUpgradeWorkaround: "The free draft and the Syllable Counter stay free.",
+  lcSignedIn: "You're signed in: rewrites use your plan.",
+  lcCopy: "Copy lyric",
+  lcCopied: "Copied",
+  lcDownload: "Download .txt",
+  lcUndo: "Undo last change",
+  lcSyllables: "{n} syllables",
+  lcShort: "{n} short",
+  lcOver: "{n} over",
+  lcOnTarget: "on target",
+  lcSample: "Start from a sample",
+  lcDraftNote: "A first draft from the built-in writer: change any line, or tap one for three alternatives.",
+  lcMoreOptions: "Add details",
+  lcGenreOption: "{genre} · about {n} syllables a line",
+  lcLineEdit: "This line, edited or as written",
+  lcApply: "Use my edit",
+  lcRewrite: "Give me three alternatives",
+  lcEmpty: "Your draft lands here, section by section.",
+  lcExportSignIn: "Export is for signed-in accounts. Use the account button at the top of the page.",
+  lcExportError: "That did not work. Your draft is still here; try again.",
+  lcUpgradeDismiss: "Keep working on the free draft",
+  faqTitle: "Questions songwriters ask",
+  closingAction: "Write lyrics now",
+};
+const pricing = {
+  billingMonth: "Monthly",
+  billingYear: "Yearly",
+  freePlanAction: "Write a lyric free",
+  checkoutClosed: "Checkout is not open yet",
+  closingFallbackTitle: "Back to the tool",
+  closingFallbackLine: "The tool is at the top of the page.",
 };
 
-/** The strings of one language, the primary text filling any key it lacks. */
+export type UiStringKey = keyof typeof primary | keyof typeof pricing;
+export type UiStrings = Record<UiStringKey, string>;
+
 export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
+  void language;
+  return { ...primary, ...pricing };
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
+/** Fill "{name}" placeholders. */
+export function fill(template: string, values: Record<string, string | number>): string {
+  return template.replace(/\{(\w+)\}/g, (m, key: string) => (key in values ? String(values[key]) : m));
 }
 
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
+/** The contact form's words, and the pricing page's own controls. */
+export type ContactStrings = { title: string; name: string; email: string; message: string; send: string; sending: string; sent: string; failed: string };
+export const CONTACT_STRINGS: ContactStrings = {
+  title: "Send a message",
+  name: "Your name",
+  email: "Email for the reply",
+  message: "What happened, and what you expected",
+  send: "Send message",
+  sending: "Sending…",
+  sent: "Your message is stored. It will be read and answered by email.",
+  failed: "The message could not be sent. Check your connection and press Send again.",
+};
 
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
-}
+export const contactStringsFor = (_language: string): ContactStrings => CONTACT_STRINGS;
