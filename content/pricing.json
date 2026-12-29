@@ -1,0 +1,282 @@
+{
+  "title": "AI Lyric Creator Pricing – Plans for Songwriters",
+  "description": "See AI Lyric Creator pricing: Songwriter and Studio plans with monthly cloud generations, a one-time credit pack, and a free lyric tool that runs on your device.",
+  "h1": "AI Lyric Creator pricing",
+  "heroText": "These plans are for writers who want more drafts than their own device gives them: a full lyric on a topic, or three fresh takes on one stubborn line. The free tool on the [AI Lyric Creator](/) home page stays free and needs no account.",
+  "ctas": [
+    {
+      "label": "Write a lyric free",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Start Songwriter monthly",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "songwriter",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start Songwriter yearly",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "songwriter-yearly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start Studio monthly",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start Studio yearly",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "studio-yearly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy 100 credits",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "credits-100",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Monthly billing is shown first. Yearly plans cost less per month and are billed once a year.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Every lyric draft made on your own device, with no sign-in and no count. Good for trying the tool and for finishing a song at your own pace."
+        },
+        {
+          "title": "Songwriter, for one writer drafting regularly",
+          "body": "$3.99 for your first month as a new customer, then $7.99 a month. 400 cloud generations a month."
+        },
+        {
+          "title": "Songwriter yearly",
+          "body": "$6.66 a month, save 17%. Billed $79.90 yearly. 400 cloud generations a month."
+        },
+        {
+          "title": "Studio, for writers running several projects",
+          "body": "$14.99 a month. 1000 cloud generations a month."
+        },
+        {
+          "title": "Studio yearly",
+          "body": "$12.49 a month, save 17%. Billed $149.90 yearly. 1000 cloud generations a month."
+        },
+        {
+          "title": "100 credits, for an occasional burst",
+          "body": "$4.99 once. 100 cloud generations that never expire."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Each paid plan uses the same stronger cloud model. The rows below are the only differences.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Plan",
+          "Cloud generations",
+          "Period",
+          "Best for"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "None; drafts run on your device",
+              "No limit",
+              "Trying the tool"
+            ],
+            "status": "working",
+            "recordKey": "free"
+          },
+          {
+            "cells": [
+              "Songwriter",
+              "400",
+              "A month, or $79.90 a year",
+              "One regular writer"
+            ],
+            "status": "working",
+            "recordKey": "songwriter"
+          },
+          {
+            "cells": [
+              "Studio",
+              "1000",
+              "A month, or $149.90 a year",
+              "Several projects at once"
+            ],
+            "status": "working",
+            "recordKey": "studio"
+          },
+          {
+            "cells": [
+              "100 credits",
+              "100, never expiring",
+              "One payment",
+              "An occasional burst"
+            ],
+            "status": "working",
+            "recordKey": "credits-100"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Secure checkout",
+      "body": "Payment is handled by Stripe; card details never reach this site. Cancelling and refunds are explained below and in the [terms](/terms/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When does a subscription renew?",
+      "answer": "Monthly plans renew every month and yearly plans once a year, on the date you started. Your generations allowance restarts on each renewal. You can cancel from your account at any time."
+    },
+    {
+      "question": "What happens to my generations if I cancel?",
+      "answer": "Cancelling stops the next charge. You keep your remaining allowance until the end of the period you already paid for, then the account returns to the free tool."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Yes, if you ask within 14 days of a charge and have not used the allowance it bought. Used subscriptions and used credit packs are not refunded. Write through the [contact form](/contact/) with the date of the charge."
+    },
+    {
+      "question": "Do the 100 credits expire?",
+      "answer": "No. A credit pack is paid once and its generations stay on your account until you use them, with no monthly reset."
+    },
+    {
+      "question": "Is there a free trial of the cloud generations?",
+      "answer": "No. Cloud generations are sold on the paid plans only. The free tool runs on your own device and is not limited, so you can try it before paying. Details are in the [refund policy](/refund/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Lyric Creator",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/pricing/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When does a subscription renew?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monthly plans renew every month and yearly plans once a year, on the date you started. Your generations allowance restarts on each renewal. You can cancel from your account at any time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my generations if I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancelling stops the next charge. You keep your remaining allowance until the end of the period you already paid for, then the account returns to the free tool."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, if you ask within 14 days of a charge and have not used the allowance it bought. Used subscriptions and used credit packs are not refunded. Write through the contact form with the date of the charge."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the 100 credits expire?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A credit pack is paid once and its generations stay on your account until you use them, with no monthly reset."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a free trial of the cloud generations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Cloud generations are sold on the paid plans only. The free tool runs on your own device and is not limited, so you can try it before paying. Details are in the refund policy."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "AI Lyric Creator",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Songwriter",
+            "price": "7.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Songwriter yearly",
+            "price": "79.90",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "14.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio yearly",
+            "price": "149.90",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "100 credits",
+            "price": "4.99",
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    ]
+  }
+}

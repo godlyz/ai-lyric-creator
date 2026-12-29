@@ -1,0 +1,90 @@
+{
+  "title": "Terms of Service | AI Lyric Creator",
+  "description": "The terms for using AI Lyric Creator: what the free tool and the paid plans provide, how cancelling and refunds work, and what you may do with the lyrics you write.",
+  "h1": "Terms of Service",
+  "heroText": "These terms govern your use of AI Lyric Creator, an independent site run by its owner. By using the site you accept them.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "The site gives you a writing tool and, on paid plans, cloud generations.",
+      "items": [
+        {
+          "title": "Free tool",
+          "body": "Drafts made on your own device are provided as they are, with no sign-in and no count, and may change as the tool develops."
+        },
+        {
+          "title": "Paid plans",
+          "body": "A plan buys a monthly allowance of cloud generations, as listed on the [pricing page](/pricing/). Unused generations do not carry over to the next month, except those from a one-time credit pack, which never expire."
+        },
+        {
+          "title": "Your account",
+          "body": "You are responsible for your login. One account is for one person; allowances are not shared or resold."
+        },
+        {
+          "title": "Fair use",
+          "body": "Automated scripts that generate in bulk, reselling lines as a service, and unlawful or abusive content are not allowed. An account breaking this may be closed."
+        }
+      ]
+    },
+    {
+      "id": "billing",
+      "title": "Billing, cancelling and refunds",
+      "body": "Subscriptions renew automatically until cancelled.",
+      "items": [
+        {
+          "title": "Cancelling",
+          "body": "Cancel any time from your account. No further charge is made and your allowance runs to the end of the period you paid for."
+        },
+        {
+          "title": "Refunds",
+          "body": "A charge is refunded when you ask within 14 days and have not used the allowance it bought. Used plans and used credit packs are not refunded. See the [refund policy](/refund/)."
+        },
+        {
+          "title": "Price changes",
+          "body": "A price change applies from your next renewal, and you are told by email beforehand."
+        }
+      ]
+    },
+    {
+      "id": "your-lyrics",
+      "title": "Your lyrics",
+      "body": "What you do with the lines you write is up to you, with two limits.",
+      "items": [
+        {
+          "title": "Your use",
+          "body": "The site claims no ownership of the lyrics you generate and charges no licence fee for them. Whether a lyric is original enough to protect is for you to judge, because model output can resemble existing songs."
+        },
+        {
+          "title": "No warranty",
+          "body": "Lines are provided as a draft. The site does not promise that a lyric is unique, fits a melody or clears any third-party right, and is not liable for losses beyond what you paid in the past twelve months."
+        },
+        {
+          "title": "Names",
+          "body": "Suno and any other product names mentioned are trademarks of their owners. This site is independent and is not affiliated with or endorsed by them."
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions about these terms",
+      "body": "Write through the [contact form](/contact/) and the question is answered directly. How the tool itself works is on the [AI Lyric Creator](/) home page."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service",
+    "author": {
+      "@type": "Organization",
+      "name": "AI Lyric Creator",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Lyric Creator",
+      "url": "https://site.example/"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Contact AI Lyric Creator",
+  "description": "Write to AI Lyric Creator about a result that looks wrong, a missing feature, a plan or billing question, or a privacy request. Say what to include so it can be acted on.",
+  "h1": "Contact AI Lyric Creator",
+  "heroText": "Use the form on this page to reach the person who runs the site. What you write arrives in the site's own inbox and is kept there until it has been answered.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these kinds. The detail you add decides how fast it can be fixed.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the topic, genre and details you gave, the line or draft you got back, and what you expected instead."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Describe the moment you wanted it: what you were writing and what you would have done with it."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Add the plan name and the date of the charge. Refund requests within 14 days are answered with the [refund policy](/refund/) in hand."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Ask to see or delete what the site holds about you. Give the email you paid with so the record can be found; see the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "Every message is read by the person who runs the site. If a fix is needed, the reply says when it is live.",
+      "items": [
+        {
+          "title": "Wrong syllable counts",
+          "body": "Send the exact line and how you say it. Accents differ, and a real example is what makes the [syllable counter](/syllable-counter/) better."
+        },
+        {
+          "title": "What the site cannot help with",
+          "body": "It does not critique your lyrics as writing, find melodies or co-writers, or answer questions about Suno or other music tools."
+        }
+      ]
+    },
+    {
+      "id": "before-you-write",
+      "title": "Before you write",
+      "body": "Some questions are answered on the site already.",
+      "items": [
+        {
+          "title": "Plans and prices",
+          "body": "Every plan, allowance and the credit pack are listed on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "How the tool works",
+          "body": "The [AI Lyric Creator](/) home page shows what the tool returns from a topic, a genre and one or two details."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact AI Lyric Creator",
+    "author": {
+      "@type": "Organization",
+      "name": "AI Lyric Creator",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Lyric Creator",
+      "url": "https://site.example/"
+    }
+  }
+}

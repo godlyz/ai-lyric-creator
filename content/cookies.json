@@ -1,0 +1,44 @@
+{
+  "title": "Cookie Policy – AI Lyric Creator",
+  "description": "Which cookies AI Lyric Creator uses, what they are for, and how to remove them in your browser.",
+  "h1": "Cookie Policy",
+  "heroText": "AI Lyric Creator sets as few cookies as it can. This page lists the ones the site relies on, what each is for, and how to clear them.",
+  "ctas": [
+    {
+      "label": "Read the Privacy Policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-sets-cookies",
+      "title": "What sets cookies",
+      "body": "Most visits here set none of the site's own. Cookies only become part of a visit in two situations.",
+      "items": [
+        {
+          "title": "When you sign in",
+          "body": "Buying a plan creates your account. A session cookie then keeps you signed in on return visits, so your paid generations are attached to you."
+        },
+        {
+          "title": "When you pay",
+          "body": "Checkout is handled by the payment provider, which sets its own cookies to process the card and prevent fraud. Those follow the provider's policy, not this one."
+        }
+      ]
+    },
+    {
+      "id": "free-tool",
+      "title": "The free tool",
+      "body": "The free tool runs in your browser on your own device, with no sign-in and no count. It works the same whether cookies are allowed or blocked: a draft's section tags, syllable counts and rhyme markers are produced on your device, not from a profile of you."
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You can block or delete cookies in your browser's privacy settings at any time. Blocking them changes only two things: you will have to sign in again on each visit, and the payment provider may decline a card it cannot check. Questions about the words on this page can be sent through the [contact form](/contact/); how other data is handled is in the [Privacy Policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/lyric-notebook.png",
+    "/images/vision-manifest.json",
+    "/images/entities/free.svg",
+    "/images/entities/songwriter.svg",
+    "/images/entities/studio.svg",
+    "/images/entities/credits-100.svg"
+  ],
+  "missing": []
+}
