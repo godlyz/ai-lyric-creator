@@ -177,6 +177,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   const visible = sheet.slice(0, shown);
 
   return (
+    <div data-capability="lyric-creator" data-operation="lyric-creator">
     <ToolFrame
       id="tool"
       label={t.lcToolLabel}
@@ -384,8 +385,8 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
         ) : null
       }
     />
+  </div>
   );
-
 }
 
 function flagText(t: UiStrings, flag: string | number): string {

@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
@@ -31,10 +31,14 @@ export function Brand({ config }: { config: SiteConfig }) {
 export function SiteHeader({ config, currentPath }: ChromeProps) {
   const pathname = currentPath ?? usePathname() ?? "/";
   const home = pathname.replace(/\/$/, "") || "/";
+  // The brand mark already opens the home page; a second link to it would repeat an action on the row.
   const links: { label: string; href: string }[] = [
-    ...config.nav,
+    ...config.nav.filter((item) => item.href !== "/"),
     { label: "Contact", href: "/contact/" },
   ];
+  // The phone drawer is rendered only on the client, so the exported page carries one entry per destination.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   return (
     <header className="ss-site-header">
       <div className="ss-header-row">
@@ -54,6 +58,7 @@ export function SiteHeader({ config, currentPath }: ChromeProps) {
         <details className="ss-menu">
           <summary aria-label="Menu">Menu</summary>
           <div className="ss-menu-drawer">
+            {mounted && home !== "/" ? <Link href="/" className="ss-menu-link">{config.brandName}</Link> : null}
             {links.map((item) => (
               <Link
                 key={item.href}

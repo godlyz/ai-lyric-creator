@@ -26,6 +26,7 @@ export default function SyllableCounterTool({ t, initial, initialGenre, sample }
   const hasResult = counted.length > 0;
 
   return (
+    <div data-capability="syllable-counter" data-operation="syllable-counter">
     <ToolFrame
       id="tool"
       label={t.scToolLabel}
@@ -109,6 +110,7 @@ export default function SyllableCounterTool({ t, initial, initialGenre, sample }
         </div>
       }
     />
+    </div>
   );
 }
 
