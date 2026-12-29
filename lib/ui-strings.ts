@@ -19,6 +19,7 @@ const primary = {
   scEmpty: "Your lines appear here with their syllable count and rhyme letter.",
   scSummary: "{lines} lines · {off} off target",
   scSummaryAll: "{lines} lines · all on target",
+  scCount: "Count syllables",
   scClear: "Clear",
   scSample: "Try a sample",
   scShort: "{n} short",

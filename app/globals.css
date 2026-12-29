@@ -42,7 +42,7 @@
   --al-line: #c9c4b4;
   --al-mute: #5c584d;
   --al-bad: #b3261e;
-  --al-edge: var(--ss-edge, 32px);
+  --al-edge: var(--ss-gutter, 32px);
 }
 
 .ss-skip {

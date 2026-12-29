@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useOperationTag } from "@/lib/operation-tag";
-import { ToolFrame, Fields, Field } from "@/components/Layout";
+import { ToolFrame, Fields, Field, PrimaryAction } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
 import { fill } from "@/lib/ui-strings";
 import { analyseLines } from "@/lib/lyrics/syllables";
@@ -16,21 +16,23 @@ export default function SyllableCounterTool({ t, initial, initialGenre, sample }
   const opRef = useOperationTag();
   const [text, setText] = useState(initial);
   const [genreId, setGenreId] = useState(initialGenre);
+  // The sheet shows the text as it stood when the visitor last pressed Count (or typed), not a half-edited line.
+  const [runText, setRunText] = useState(initial);
   const genre = GENRES.find((g) => g.id === genreId) ?? null;
   const rows = useMemo<Row[]>(
-    () => analyseLines(text, genre ? genreTarget(genre.id) : 0).map((l) => ({ ...l, tag: l.tag ? l.tag.slice(1, -1) : null })),
-    [text, genre],
+    () => analyseLines(runText, genre ? genreTarget(genre.id) : 0).map((l) => ({ ...l, tag: l.tag ? l.tag.slice(1, -1) : null })),
+    [runText, genre],
   );
   const counted = rows.filter((r) => !r.tag);
   const off = counted.filter((r) => r.flag).length;
   const hasResult = counted.length > 0;
 
   return (
-    <div data-capability="syllable-counter" data-operation="syllable-counter">
+    <div data-capability="syllable-counter" data-operation="syllable-counter" data-state={hasResult ? "success" : "idle"}>
     <ToolFrame
       id="tool"
       label={t.scToolLabel}
-      state={hasResult ? "result" : "idle"}
+      state={hasResult ? "success" : "idle"}
       className="al-tool"
       input={
         <div className="al-input">
@@ -58,12 +60,15 @@ export default function SyllableCounterTool({ t, initial, initialGenre, sample }
               </select>
             </Field>
           </Fields>
-          <div className="al-quiet-actions">
-            <button type="button" className="al-link" data-demo-sample onClick={() => setText(sample)}>
+          <div className="al-start">
+            <PrimaryAction data-tool-run="syllable-counter" data-jtbd-action onClick={() => setRunText(text)}>
+              {t.scCount}
+            </PrimaryAction>
+            <button type="button" className="al-link" data-demo-sample onClick={() => { setText(sample); setRunText(sample); }}>
               {t.scSample}
             </button>
             {text ? (
-              <button type="button" className="al-link" onClick={() => setText("")}>
+              <button type="button" className="al-link" onClick={() => { setText(""); setRunText(""); }}>
                 {t.scClear}
               </button>
             ) : null}

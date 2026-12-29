@@ -22,7 +22,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   const [sheet, setSheet] = useState<Sheet[]>([]);
   const [shown, setShown] = useState(0);
   const [phase, setPhase] = useState(0);
-  const [state, setState] = useState<"idle" | "working" | "result" | "error">("idle");
+  const [state, setState] = useState<"idle" | "working" | "success" | "error">("idle");
   const [seed, setSeed] = useState(1);
   const [history, setHistory] = useState<Sheet[][]>([]);
   const [selected, setSelected] = useState<number | null>(null);
@@ -69,7 +69,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
       const id = window.setTimeout(() => {
         setShown(stop);
         setPhase(index + 1);
-        if (index === stops.length - 1) setState("result");
+        if (index === stops.length - 1) setState("success");
       }, 220 * (index + 1));
       timers.current.push(id);
     });
@@ -172,12 +172,12 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   const phases = Math.max(1, phaseLabels.length);
   const progress = state === "working" ? Math.min(100, Math.round((phase / phases) * 100)) : 0;
   const currentPhase = phaseLabels[Math.min(phase, phases - 1)]?.label ?? "";
-  const analysed = state === "result" ? analyseDraft(sheet.map((l) => l.text), genre) : [];
+  const analysed = state === "success" ? analyseDraft(sheet.map((l) => l.text), genre) : [];
 
   const visible = sheet.slice(0, shown);
 
   return (
-    <div data-capability="lyric-creator" data-operation="lyric-creator">
+    <div data-capability="lyric-creator" data-operation="lyric-creator" data-state={state}>
     <ToolFrame
       id="tool"
       label={t.lcToolLabel}
@@ -240,12 +240,13 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
             ) : (
               <PrimaryAction
                 data-tool-run="lyric-creator"
-                className={state === "result" ? "al-again" : undefined}
+                data-jtbd-action
+                className={state === "success" ? "al-again" : undefined}
                 aria-disabled={!ready}
-                onClick={state === "result" ? again : run}
+                onClick={state === "success" ? again : run}
                 hint={!ready ? t.lcNotReady : undefined}
               >
-                {state === "result" ? t.lcAgain : t.lcStart}
+                {state === "success" ? t.lcAgain : t.lcStart}
               </PrimaryAction>
             )}
             <button
@@ -280,7 +281,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
                       {l.tag}
                     </li>
                   ) : (
-                    <li key={l.id} className="al-line" data-lyric-line data-syllables={state === "result" ? analysed[i]?.syllables : undefined}>
+                    <li key={l.id} className="al-line" data-lyric-line data-syllables={state === "success" ? analysed[i]?.syllables : undefined}>
                       <button
                         type="button"
                         className={selected === l.id ? "al-line-text is-selected" : "al-line-text"}
@@ -290,7 +291,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
                       >
                         {l.text}
                       </button>
-                      {state === "result" && analysed[i] ? (
+                      {state === "success" && analysed[i] ? (
                         <>
                           <span className="al-count">{analysed[i].syllables}</span>
                           {analysed[i].rhyme ? <span className="al-letter">{analysed[i].rhyme}</span> : null}
@@ -301,7 +302,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
                   ),
                 )}
               </ol>
-              {state === "result" ? (
+              {state === "success" ? (
                 <div className="al-sheet-actions">
                   <button type="button" className="al-btn" onClick={copy}>
                     {copied ? t.lcCopied : t.lcCopy}
