@@ -1,0 +1,107 @@
+{
+ "collection": "genres",
+ "observedAt": "2026-12-29T14:48:02.690Z",
+ "recordCount": 10,
+ "records": [
+  {
+   "name": "LyricStudio",
+   "fields": {
+    "score": "9.4",
+    "best-for": "Serious songwriters",
+    "structure-rhyme-control": "Strong",
+    "free-tier": "Limited"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "Freshbots",
+   "fields": {
+    "score": "9.1",
+    "best-for": "Free, genre-aware drafts",
+    "structure-rhyme-control": "Medium",
+    "free-tier": "Yes"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "MuseGen",
+   "fields": {
+    "score": "9.0",
+    "best-for": "All-in-one: lyrics → song",
+    "structure-rhyme-control": "Guided (type/mood/structure)",
+    "free-tier": "Yes"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "Suno",
+   "fields": {
+    "score": "8.9",
+    "best-for": "Hearing the song instantly",
+    "structure-rhyme-control": "Medium",
+    "free-tier": "Yes"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "Udio",
+   "fields": {
+    "score": "8.5",
+    "best-for": "Flexible lyrics-to-track",
+    "structure-rhyme-control": "Medium",
+    "free-tier": "Yes"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "Claude",
+   "fields": {
+    "score": "8.3",
+    "best-for": "Literary, meter-aware lines",
+    "structure-rhyme-control": "On request",
+    "free-tier": "Yes"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "ChatGPT",
+   "fields": {
+    "score": "8.1",
+    "best-for": "Iterative co-writing",
+    "structure-rhyme-control": "On request",
+    "free-tier": "Yes"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "Rytr",
+   "fields": {
+    "score": "7.6",
+    "best-for": "Budget & multilingual",
+    "structure-rhyme-control": "Light",
+    "free-tier": "Yes"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "LyricLab",
+   "fields": {
+    "score": "7.3",
+    "best-for": "Lightweight idea-starter",
+    "structure-rhyme-control": "Light",
+    "free-tier": "Yes"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  },
+  {
+   "name": "AISEO",
+   "fields": {
+    "score": "6.9",
+    "best-for": "Quick keyword-to-lyrics",
+    "structure-rhyme-control": "Minimal",
+    "free-tier": "Trial"
+   },
+   "sourceUrl": "https://www.musegen.ai/blog/10-best-ai-lyrics-generators-2026"
+  }
+ ]
+}

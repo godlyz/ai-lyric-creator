@@ -1,0 +1,16 @@
+{
+  "name": "AI Lyric Creator",
+  "short_name": "AI Lyric Creator",
+  "description": "AI Lyric Creator",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f3d64a",
+  "theme_color": "#f3d64a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

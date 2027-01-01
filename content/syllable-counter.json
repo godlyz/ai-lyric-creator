@@ -1,0 +1,179 @@
+{
+  "title": "Syllable Counter – Count Syllables in Every Line | AI Lyric Creator",
+  "description": "Free syllable counter for lyrics: paste your lines and see each line's syllable count, its rhyme marker and which lines fall off the genre's target count.",
+  "h1": "Syllable Counter",
+  "heroText": "Paste your lyric and every line comes back with its syllable count, its rhyme marker and a flag where it falls off the target count for your song genre. It is free, runs on your own device and needs no sign-in.",
+  "ctas": [
+    {
+      "label": "Write a full lyric with AI Lyric Creator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it counts",
+      "body": "The counter reads each line on its own, so a verse and a chorus are measured separately rather than as one block. Everything runs in your browser as you work.",
+      "steps": [
+        {
+          "title": "Paste your lines",
+          "body": "Put in a verse, a chorus or a whole draft, one line per row. Lines in square brackets such as [Verse 1] stay as headings on the sheet and are not counted; the Load sample link fills the box with a four-line chorus you can replace."
+        },
+        {
+          "title": "Pick the target",
+          "body": "Choose the genre your song is in: Pop and Rock aim at 8 syllables a line, Country at 9, Rap at 12. Changing the genre re-marks every line at once, so the same verse can be checked against a different melody."
+        },
+        {
+          "title": "Read the count and the letter",
+          "body": "Press Count syllables and each line comes back with its syllable number and a rhyme letter. Lines that end on the same sound share a letter, so your scheme (AABB, ABAB) is visible as a pattern."
+        },
+        {
+          "title": "Fix the flagged lines",
+          "body": "A line off the target is flagged 1 short or 1 over, with the real difference. Trim a word or swap one and count again, or let the [AI Lyric Creator](/) propose three alternatives that keep the meaning and the rhyme."
+        }
+      ]
+    },
+    {
+      "id": "marks",
+      "title": "What the marks mean",
+      "body": "Three marks appear beside your text. Each one answers a different question about the line.",
+      "items": [
+        {
+          "title": "Syllable count",
+          "body": "The number of beats a line holds when spoken. Matching counts across paired lines is what makes a verse, chorus and bridge sit evenly on the same melody. Words are looked up in the CMU Pronouncing Dictionary; a word it does not know is counted by its vowels."
+        },
+        {
+          "title": "Rhyme marker",
+          "body": "A letter shared by lines with the same ending sound. Looking at the markers as a pattern shows your rhyme scheme, such as AABB or ABAB. A line whose ending matches no other line keeps its own letter."
+        },
+        {
+          "title": "Off-target flag",
+          "body": "The red mark for a line longer or shorter than the genre's target, saying by how much. It is a prompt to look, not a rule: a deliberately short last line is often the hook."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits",
+      "body": "The counter measures written English lines. It does not judge whether the lyric is good.",
+      "items": [
+        {
+          "title": "Counting is an estimate",
+          "body": "English syllable counts can differ by accent, especially in sung or slurred words. Treat a disputed word as a prompt to sing the line."
+        },
+        {
+          "title": "One language",
+          "body": "Lines in other languages may be counted inaccurately. The tool is built for English lyrics."
+        },
+        {
+          "title": "No melody",
+          "body": "It does not read audio or detect tempo. It works from the words you type or paste, and it does not mark stressed syllables: two lines with the same count can still feel different in the mouth, so sing them once."
+        },
+        {
+          "title": "What is not uploaded",
+          "body": "Text counted on this page stays on your device. Only a paid cloud generation sends your input to the site's server, as the [pricing page](/pricing/) explains."
+        }
+      ]
+    },
+    {
+      "id": "who-its-for",
+      "title": "Who it helps",
+      "body": "Two moments bring most people here.",
+      "items": [
+        {
+          "title": "Fitting a line to the beat",
+          "body": "You have a melody and a line that will not sit on it. The count shows how far off you are, in syllables rather than guesswork."
+        },
+        {
+          "title": "Preparing AI-generated lyrics for Suno",
+          "body": "A draft from an AI tool can carry uneven lines. Count them before you paste into Suno, so the sung result keeps its shape."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Count your lines now",
+      "body": "Paste a lyric into the counter at the top of this page and see every count at once.",
+      "items": [
+        {
+          "title": "Count my syllables",
+          "body": "Go back to the top of this page and paste your first verse."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I count syllables in a song lyric?",
+      "answer": "Count the beats you hear when you say the line naturally: \"I walk the empty street at night\" has eight. Paste the line here and the counter gives that number for every line at once."
+    },
+    {
+      "question": "Why do syllable counts matter in a chorus?",
+      "answer": "A chorus repeats one melody, so every line of it needs a steady count to fit. If one line is two syllables longer, the singer has to squeeze or drop words. The flag on this page shows which lines break the pattern."
+    },
+    {
+      "question": "Does the syllable counter detect rhyme?",
+      "answer": "Yes. Lines that share an ending sound get the same marker, so the rhyme scheme is visible as a pattern. Lines with no matching ending keep a letter of their own."
+    },
+    {
+      "question": "Is the syllable counter free?",
+      "answer": "Yes. It runs in your browser on your own device, with no sign-in and no daily limit. The paid plans are only for cloud generations of new lines and drafts."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/syllable-counter/#app",
+        "name": "AI Lyric Creator Syllable Counter",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/syllable-counter/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I count syllables in a song lyric?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Count the beats you hear when you say the line naturally: \"I walk the empty street at night\" has eight. Paste the line here and the counter gives that number for every line at once."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do syllable counts matter in a chorus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A chorus repeats one melody, so every line of it needs a steady count to fit. If one line is two syllables longer, the singer has to squeeze or drop words. The flag on this page shows which lines break the pattern."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the syllable counter detect rhyme?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Lines that share an ending sound get the same marker, so the rhyme scheme is visible as a pattern. Lines with no matching ending stay unmarked."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the syllable counter free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It runs in your browser on your own device, with no sign-in and no daily limit. The paid plans are only for cloud generations of new lines and drafts."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

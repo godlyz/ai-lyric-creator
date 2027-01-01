@@ -1,0 +1,222 @@
+{
+  "title": "AI Lyric Creator – Write Lyrics That Fit the Beat",
+  "description": "AI Lyric Creator writes an English lyric draft from your topic, genre and a real detail, with the syllable count and rhyme on every line. Free, no sign-in.",
+  "h1": "AI Lyric Creator",
+  "heroText": "Type a topic, a genre and one or two details only you know, and this AI lyric creator writes a complete English lyric draft: verses, a chorus and a bridge, every line showing its syllable count and rhyme. Lines that fall off the genre's target count are flagged so you can fix them before you sing. It is free, runs on your own device, and needs no sign-in.",
+  "ctas": [
+    {
+      "label": "See the paid plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "The tool does two jobs on your own device: it writes the draft, then it measures every line the way a singer would. Neither needs an account.",
+      "steps": [
+        {
+          "title": "Give it something real",
+          "body": "Pick one of four genres (Pop, Country, Rap or Rock), type a topic and add one or two details from your own life: a street, a time of day, the thing someone always said. The details are placed into the lines themselves, so two writers with the same topic get different drafts."
+        },
+        {
+          "title": "Press Create lyrics",
+          "body": "The draft appears at once as a song sheet: [Verse 1], [Chorus], [Verse 2], [Bridge] and a closing [Chorus]. Change the genre or the details and press again for a new take on the same idea; nothing you type leaves your browser."
+        },
+        {
+          "title": "Read the margin",
+          "body": "Every line carries a pencil-grey syllable count and a rhyme letter. The letters repeat where line endings share a sound, so the sheet shows your rhyme scheme at a glance."
+        },
+        {
+          "title": "Fix the flagged lines",
+          "body": "A red mark beside a count means the line is off the genre's target: 8 syllables for Pop and Rock, 9 for Country, 12 for Rap. Shorten the line or swap a word until the mark clears. To let the tool do it, click the line."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "What a checked chorus looks like",
+      "body": "The counter on the [syllable counter](/syllable-counter/) page returns these marks for a four-line hook with a target of eight syllables. Two lines miss the target and are flagged.",
+      "items": [
+        {
+          "title": "You learned my coffee order first",
+          "body": "8 syllables, marked A: on target, and the line ends in the -irst sound."
+        },
+        {
+          "title": "Neon on a Tuesday night",
+          "body": "7 syllables, marked B: flagged 1 short. Keep the image and add a word, or use one of the line's alternatives, such as \"We were neon on a Tuesday night\" (8)."
+        },
+        {
+          "title": "Before I ever said a word",
+          "body": "8 syllables, marked A: on target. \"Word\" against \"first\" is a slant rhyme, close enough to land, which is what most writers use in a chorus."
+        },
+        {
+          "title": "Now your name is what I order first",
+          "body": "9 syllables, marked A: flagged 1 over. Sung quickly it can still work, which is why the flag is a prompt and not a verdict."
+        }
+      ]
+    },
+    {
+      "id": "song-structure",
+      "title": "Why the checks matter",
+      "body": "A chatbot can rhyme. What it rarely does is count, because it reads spelling instead of sound. These are the parts of a lyric the tool keeps honest.",
+      "items": [
+        {
+          "title": "Song structure",
+          "body": "Verses carry the story, the chorus repeats the feeling, and a bridge breaks the pattern before the last chorus. The draft tags each section so you can see whether your song has a shape."
+        },
+        {
+          "title": "The hook",
+          "body": "The hook is the line people hum after the song ends. It needs a steady syllable count across its lines, because a melody repeats exactly. A flagged hook line is the first thing to fix."
+        },
+        {
+          "title": "The rhyme scheme",
+          "body": "A rhyme scheme is the pattern of line endings, written as letters: AABB, ABAB. The marker on each line shows the pattern you have, and a scheme that holds from verse to verse is one sign the lyric was planned, not pasted."
+        },
+        {
+          "title": "Line length",
+          "body": "Each genre has its own target count. Every line is measured against the number that belongs to the genre you chose, in your browser from a built-in word list; a word the list does not hold is counted by its vowel groups."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What the free draft does not do",
+      "body": "The free version is honest about its edges so you know what you are holding.",
+      "items": [
+        {
+          "title": "Its lines are assembled, not imagined",
+          "body": "The free draft is built on your device from line patterns shaped for the genre you chose, filled with your topic and details. The lines are plain and singable, but a turn of phrase only a writer would find is yours to add. The stronger cloud model is part of the [paid plans](/pricing/)."
+        },
+        {
+          "title": "It writes in English only",
+          "body": "Give it an English topic and you get an English lyric. Other languages are not supported."
+        },
+        {
+          "title": "Copy and export",
+          "body": "Copy the text anywhere, free and without an account. Exporting a copy formatted for Suno or Udio, or saving a song to your account, asks for a sign-in."
+        },
+        {
+          "title": "Rewrites and the stronger model are paid",
+          "body": "Songwriter adds the cloud model and three-version line rewrites. It costs $3.99 for your first month, then $7.99 a month. Each cloud generation sends your topic and details to the site's server; the free draft never leaves your device."
+        }
+      ]
+    },
+    {
+      "id": "ownership",
+      "title": "Who the lyrics belong to",
+      "body": "Every draft here is written by AI, and the lines show it. Keep your own edits if you plan to release the song.",
+      "items": [
+        {
+          "title": "Keep a record of what you changed",
+          "body": "The [U.S. Copyright Office's report on AI and copyrightability](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) says material generated by AI alone is not protected, while the human contribution around it can be. Your rewrites are that contribution, so save your drafts as you go."
+        },
+        {
+          "title": "Compare before you publish",
+          "body": "A detail you supplied stays yours, but a rhyming pair the model has read a thousand times may already be in a song. Read the finished lyric against the writers you love before you record it."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Write your first verse now",
+      "body": "Your topic is enough to begin."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does AI Lyric Creator write rap lyrics?",
+      "answer": "Yes. Pick rap as the genre and the draft comes with long verses, a short hook and a rhyme scheme that fits. Every bar shows its syllable count, and bars that run over or under rap's target of 12 are flagged. Three-version line rewrites are part of the [paid plans](/pricing/)."
+    },
+    {
+      "question": "A line is flagged. Do I have to change it?",
+      "answer": "No. The flag means the line has a different syllable count from the genre's target. Sing it once. If it fits the melody, keep it. If you stumble, shorten it yourself or click the line for alternatives."
+    },
+    {
+      "question": "Can I check lines I wrote myself?",
+      "answer": "Yes. The [syllable counter](/syllable-counter/) counts the syllables of every line you paste and shows the rhyme sound at each line end, with no sign-in."
+    },
+    {
+      "question": "Does it make the music too?",
+      "answer": "No. It writes and checks lyrics only. Copy the finished text into Suno, Udio or your recording software, or use the export that formats it for them after you sign in."
+    },
+    {
+      "question": "A result looks wrong. Who do I tell?",
+      "answer": "Write through the form on the [contact page](/contact/) with the topic, genre and details you typed and the line you expected instead, so it can be reproduced and checked."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "AI Lyric Creator",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Lyric Creator",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "description": "Writes an English lyric draft with the syllable count and rhyme marker on every line, and flags lines off the genre's target.",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "AI Lyric Creator"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does AI Lyric Creator write rap lyrics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Pick rap as the genre and the draft comes with long verses, a short hook and a rhyme scheme that fits, with every bar's syllable count shown."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A line is flagged. Do I have to change it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The flag means the line's syllable count differs from the genre's target. Sing it once; keep it if it fits the melody."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I check lines I wrote myself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The syllable counter counts every line you paste and shows the rhyme sound at each line end."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it make the music too?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It writes and checks lyrics only. Copy the text into Suno, Udio or your recording software."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A result looks wrong. Who do I tell?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write through the form on the contact page with the inputs you typed and the result you expected."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Refund Policy – AI Lyric Creator",
+  "description": "How refunds, cancellations and credits work on AI Lyric Creator paid plans, and what to send if a paid generation failed.",
+  "h1": "Refund Policy",
+  "heroText": "This page covers the paid plans on AI Lyric Creator: what happens when a paid generation does not arrive, how cancelling works, and what a refund request should include. Prices and allowances are on the [pricing page](/pricing/).",
+  "ctas": [
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-counts-as-delivered",
+      "title": "What counts as delivered",
+      "body": "A cloud generation is delivered when a draft or a set of alternative lines comes back with its counts and markers.",
+      "items": [
+        {
+          "title": "A full draft",
+          "body": "Every line carries a section tag and its syllable count, and lines off the genre's target count are flagged."
+        },
+        {
+          "title": "Line alternatives",
+          "body": "Three lines that keep the chosen line's meaning and rhyme, each with its syllable count and a flag where it is off target."
+        }
+      ]
+    },
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "You can cancel a subscription at any time before it renews. Cancelling keeps the plan's generations until the end of the period you already paid for, and nothing is charged after that. A yearly plan runs to the end of its year on the same rule. Credits bought as a one-time pack are different: they never expire, so there is no period to run out."
+    },
+    {
+      "id": "when-we-refund",
+      "title": "When we refund",
+      "body": "Money is returned when a charge took payment for something not delivered.",
+      "items": [
+        {
+          "title": "A failed generation",
+          "body": "For a paid generation that returned an error or no result, write through the contact form and the generation is credited back to your allowance or refunded."
+        },
+        {
+          "title": "A wrong or duplicate charge",
+          "body": "A charge made twice, or a renewal made after you cancelled, is refunded in full to the original payment method."
+        }
+      ]
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask",
+      "body": "Send the request through the [contact form](/contact/) and it is answered by the site's owner. Your rights under the consumer law of your country are not limited by this page.",
+      "steps": [
+        {
+          "title": "Include the account and the charge",
+          "body": "Give the sign-in email on the account, the amount and the date as it appears on your card statement."
+        },
+        {
+          "title": "Describe what went wrong",
+          "body": "For a failed generation, say what you typed as topic and genre, and whether the error message appeared or nothing came back."
+        },
+        {
+          "title": "Say what you want",
+          "body": "A refund to your card, or the generations restored to this month's allowance. You will get a reply confirming which one is being done."
+        }
+      ]
+    },
+    {
+      "id": "not-a-billing-matter",
+      "title": "Not a billing matter",
+      "body": "A draft you dislike is still a delivered draft.",
+      "items": [
+        {
+          "title": "Rhyme choices",
+          "body": "A slant rhyme where you wanted a perfect one, or a pair of rhymes you consider cliché rhymes, is a matter of taste. Try the line alternatives or a different genre."
+        },
+        {
+          "title": "Copyright",
+          "body": "Who may use a finished lyric is covered under copyright by the terms, not by a refund. The [terms of service](/terms/) set out how the drafts are owned."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
