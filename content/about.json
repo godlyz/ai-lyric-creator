@@ -1,0 +1,131 @@
+{
+  "title": "About AI Lyric Creator: Who Builds It and How It Checks",
+  "description": "Who builds AI Lyric Creator, how the tool checks every line for syllable count and rhyme, what the free draft does and does not do, and who owns the lyrics.",
+  "h1": "About AI Lyric Creator: Who Builds It and How It Checks Every Line",
+  "heroText": "AI Lyric Creator is a small, independent tool for people who have a topic and a beat but not yet the words. This page tells you who builds it, how a draft is actually made, what happens to what you type in, and what the tool refuses to do. If you would rather skip the story, the [lyric tool](/) is on the home page and works without an account.",
+  "ctas": [
+    {
+      "label": "Open the lyric tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See plans and limits",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Check any pasted line",
+      "href": "/syllable-counter/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-this-site-exists",
+      "title": "Why this site exists",
+      "body": "Most lyric tools stop at the draft. They hand you lines and leave you to find out the hard way — mid-recording, usually — that a verse will not sit on the beat. The complaint underneath almost every bad AI lyric is the same: the words are generic, the rhymes are forced, and nobody counted the syllables. This site was built to answer exactly that complaint. It treats the syllable count and the rhyme sound as part of the lyric, not as homework for you.",
+      "items": [
+        {
+          "title": "The check other tools skip",
+          "body": "Every line in a draft from this tool carries its syllable count and its rhyme sound, and any line that does not fit the pattern gets flagged so you can see the problem before you hear it."
+        },
+        {
+          "title": "What a checked line looks like",
+          "body": "A pair like \"Turn the radio down low\" and \"the only noise in this town\" shows up as two lines of seven syllables each, both on the rhyme sound -own. If one of them had come back with nine syllables, it would be marked, and you would fix it in one click instead of counting on your fingers."
+        },
+        {
+          "title": "Real details beat generic lines",
+          "body": "The draft asks for one real detail about your topic — a place, an object, a habit — because a concrete detail is what pushes a lyric away from the stock phrases every chatbot reaches for. A song about leaving town reads differently when the tool knows it rains there in October."
+        }
+      ]
+    },
+    {
+      "id": "who-builds-it",
+      "title": "Who builds it",
+      "body": "AI Lyric Creator is an independent site built and run by one person. There is no company behind the name, no invented brand story, and no affiliation with any model provider or music platform — the name simply says what the tool does. That setup is also the product decision: the site's advantage over the bigger lyric tools is that it does one job and shows its work. They hand you a draft and ask for a subscription before you can judge it; this site shows you the syllable and rhyme check on the free draft, so you can see whether the lines fit your beat before any money is involved. If a check looks wrong, or something breaks, you write to the person who can fix it: use the [contact form](/contact/) and it reaches the person who maintains the code."
+    },
+    {
+      "id": "how-it-works",
+      "title": "How a draft is made and checked",
+      "body": "A result on this site passes through two distinct stages, and it helps to know where each one runs, because that is also where your words go — and where they do not.",
+      "items": [
+        {
+          "title": "You give a topic, a genre and one real detail",
+          "body": "The form asks for your topic, a genre, and a concrete detail tied to the topic. The detail is not decoration: the draft is written around it, which is how the tool keeps lines specific instead of generic."
+        },
+        {
+          "title": "The draft is generated in paragraphs with labels",
+          "body": "Generation runs on the site's own model key, and the result comes back as a full draft with section labels — verse, chorus, bridge — so it reads like a song rather than a wall of text. If one line fights you, you can ask for three fresh versions of that line alone instead of regenerating the whole song."
+        },
+        {
+          "title": "The checks run in your browser, not on a server",
+          "body": "Once the draft exists, the syllable count and the rhyme sound for every line are computed locally in your browser. Those checks never leave your device, which is why they are instant and why the flagged lines appear the moment the draft lands."
+        },
+        {
+          "title": "What happens to what you type",
+          "body": "The topic, genre and detail you enter are used to write your draft. The checking itself happens on your device, and on the free tier a draft is not stored for you — if you want your work kept between sessions, that is what the paid plans' saved work is for."
+        },
+        {
+          "title": "The free daily trial needs no sign-in",
+          "body": "You can try the tool each day without creating an account. Because the free tier runs in a shared lane, it promises no speed: while your draft is being written you see a progress indicator and an estimate, and the page stays usable while you wait. Speed is what the paid lane sells."
+        }
+      ]
+    },
+    {
+      "id": "free-draft",
+      "title": "What the free draft does and does not do",
+      "body": "The free draft is the whole tool in miniature: a complete draft built from your topic, genre and detail, with the syllable count and rhyme sound shown on every line and the off-beat lines flagged. It is a real, usable lyric, not a teaser. What it is not is the paid tier. The paid plans carry larger limits, a stronger model, saved work and a commercial license; the free draft carries none of those. If you write more than the daily trial covers, the plans and their exact limits are laid out on the [pricing page](/pricing/). Who owns a lyric, and what you may do with it, follows the [terms of service](/terms/) — that document, not this page, is the word on ownership and licensing.",
+      "items": [
+        {
+          "title": "What you get free",
+          "body": "A checked draft, line by line, with counts and flags, every day, no account needed."
+        },
+        {
+          "title": "What waits for the paid plans",
+          "body": "More generations, a stronger model writing the drafts, your work saved between sessions, and a commercial license for what you make. Same tool, same checks — bigger room to work in."
+        }
+      ]
+    },
+    {
+      "id": "out-of-scope",
+      "title": "What the tool deliberately does not do",
+      "body": "Saying no to a few things is part of how this site stays good at one thing. Two jobs in particular belong to other tools, and pretending otherwise would make every draft worse.",
+      "items": [
+        {
+          "title": "No full-song generation",
+          "body": "The tool writes and checks lyrics only. It does not produce beats, vocals, audio or a finished track — if you want a song made, you take the exported lyric to a music tool and feed it there."
+        },
+        {
+          "title": "No lyric videos",
+          "body": "Turning lyrics into a video is a different craft with different tools. Nothing on this site renders video, so a lyric here is text you can read, edit and export."
+        }
+      ]
+    },
+    {
+      "id": "what-it-is-for",
+      "title": "What this tool is for",
+      "body": "This site exists for the gap between having something to say and having a take you can record. It is for the writer who knows their chorus is close but will not sit on the beat, and who wants to see, line by line, what is off — not to guess. That is also why the checks do not stop at generated drafts: if you have lines of your own already written, the [syllable counter](/syllable-counter/) checks any line you paste against it, the same way the tool checks its own. And if you are new here, the [lyric tool](/) on the home page is where a first draft is waiting — no account, one real detail from you, and a check on every line before you commit anything to a recording."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will the tool write in the style of a living artist?",
+      "answer": "No. The tool writes in the genre you choose, not in the voice of a named living artist, and it will not imitate one. Genre gives you a register and a rhyme habit; a specific person's voice is not something this site will reproduce."
+    },
+    {
+      "question": "Is there a mobile app?",
+      "answer": "No. AI Lyric Creator is a web tool, and it is built to work in a phone browser as well as on a desktop. There is nothing to install and no store listing to trust."
+    },
+    {
+      "question": "Why is it called AI Lyric Creator and not some invented brand?",
+      "answer": "Because the name is the honest description of the tool. The site is independent and single-owner, so there is no company name to hide behind and no partnership to imply. You are using a tool named for what it does, built by the person you can reach through the contact form."
+    },
+    {
+      "question": "What if I disagree with a syllable count?",
+      "answer": "English has words that can be counted either way — \"fire\" and \"hour\" are the usual suspects — so a count can legitimately differ from the way you sing a line. If a count looks plainly wrong to you, send the line through the [contact form](/contact/); the checking rules live with the person who fixes them."
+    },
+    {
+      "question": "Does the site show ads while I write?",
+      "answer": "No. The tool carries no ads; the site is funded by the paid plans, not by advertising around your draft."
+    }
+  ]
+}

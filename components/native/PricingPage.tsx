@@ -44,6 +44,9 @@ export default function PricingPage({ content, config }: Props) {
             <Faq items={faq.map((f) => ({ question: f.question, answer: f.answer }))} />
           </Section>
         ) : null}
+        <Section id="about">
+          <p>Who builds this tool, and how it checks every line before you hear a problem: that story is on the <a href="/about/">about page</a>.</p>
+        </Section>
         <Section id="start">
           <p><a className="ss-primary al-closing-link" href="/">{t.closingAction}</a></p>
         </Section>
