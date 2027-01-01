@@ -6,431 +6,345 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "AI Lyric Creator – Write Lyrics That Fit the Beat",
-    "description": "AI Lyric Creator writes an English lyric draft from your topic, genre and a real detail, with the syllable count and rhyme on every line. Free, no sign-in.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "AI Lyric Creator",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:381705f0f2fa8fac5822d59dc8ce14f33101e0e1ac6be801534fdebf9149315c",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "AI Lyric Creator Pricing – Plans for Songwriters",
-    "description": "See AI Lyric Creator pricing: Songwriter and Studio plans with monthly cloud generations, a one-time credit pack, and a free lyric tool that runs on your device.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "431f7504cfc2e67df7e754f1d8d446619f083b395b62880567e83bb7ae6b066b",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:1a9cca8dd489a85f13c90ba25f83c550cc0765a5878793eb2d9b5b7ae822aba5",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/syllable-counter/",
-    "contentKey": "syllable-counter",
-    "title": "Syllable Counter – Count Syllables in Every Line | AI Lyric Creator",
-    "description": "Free syllable counter for lyrics: paste your lines and see each line's syllable count, its rhyme marker and which lines fall off the genre's target count.",
-    "index": true,
-    "canonical": "/syllable-counter/",
-    "navLabel": "Syllable Counter",
-    "role": "tool",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/syllable-counter/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "3e62910d872261911e9a5b4c4bb7d0e1c94b1da9ccab16d7b0836f4cd18a07b6",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:f4f93037d79021998cf96fe5c149f2c2a7a601973386d74ab72eb51b6c8d043d",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact AI Lyric Creator",
-    "description": "Write to AI Lyric Creator about a result that looks wrong, a missing feature, a plan or billing question, or a privacy request. Say what to include so it can be acted on.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "206ac34a75cd89833246c919b55d7b603600e5ba5af5460fb913f80f32177d13",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:d146281e181d0612a83626cb31f534199f5381aad26f372949a3386bef71a148",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy | AI Lyric Creator",
-    "description": "What AI Lyric Creator collects: form messages, account and payment records, and the text you send for a paid cloud generation. What stays on your device and how to ask for deletion.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy Policy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "3c112d2d9be698dfc06cc06831b47fde4ad582b0d4c020be8b61ed24444a534b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:94be1e99bbf286fdf0c462b277eec55521f97f24ba3e9061eb3dc5aa668e66e6",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service | AI Lyric Creator",
-    "description": "The terms for using AI Lyric Creator: what the free tool and the paid plans provide, how cancelling and refunds work, and what you may do with the lyrics you write.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms of Service",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ec01b40b151ce8d7b10a5d678dcfd8519f358be98a88501cd17b3e831a16b5d8",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:5a85970a5f49114e7c75edf6ef6bb6bfd3bd402aab653df6cfc64b0909e60b02",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy – AI Lyric Creator",
-    "description": "Which cookies AI Lyric Creator uses, what they are for, and how to remove them in your browser.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy – AI Lyric Creator",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "532fd5bef81015d520d5b4a1f5bec6136e8c64cc63e422e637a94bbe76fb96d1",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:721aa80c1a5a4944101220a2b48dacf83f50e23fa024635221037a6561c3e781",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund Policy – AI Lyric Creator",
-    "description": "How refunds, cancellations and credits work on AI Lyric Creator paid plans, and what to send if a paid generation failed.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "Refund Policy – AI Lyric Creator",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "d36090869e5d9577d26275dc9d9bbbacca5e95bd68dd1f7e3c395098c467d565",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b98654ea93065f9d3bc56d38813fc72a8dfc14fde14083de892ffa1b3522da40",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Lyric Creator – Write Lyrics That Fit the Beat",
+      "description": "AI Lyric Creator writes an English lyric draft from your topic, genre and a real detail, with the syllable count and rhyme on every line. Free, no sign-in.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "AI Lyric Creator",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:381705f0f2fa8fac5822d59dc8ce14f33101e0e1ac6be801534fdebf9149315c",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "AI Lyric Creator Pricing – Plans for Songwriters",
+      "description": "See AI Lyric Creator pricing: Songwriter and Studio plans with monthly cloud generations, a one-time credit pack, and a free lyric tool that runs on your device.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "431f7504cfc2e67df7e754f1d8d446619f083b395b62880567e83bb7ae6b066b",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:1a9cca8dd489a85f13c90ba25f83c550cc0765a5878793eb2d9b5b7ae822aba5",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/syllable-counter/",
+      "contentKey": "syllable-counter",
+      "title": "Syllable Counter – Count Syllables in Every Line | AI Lyric Creator",
+      "description": "Free syllable counter for lyrics: paste your lines and see each line's syllable count, its rhyme marker and which lines fall off the genre's target count.",
+      "index": true,
+      "canonical": "/syllable-counter/",
+      "navLabel": "Syllable Counter",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/syllable-counter/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3e62910d872261911e9a5b4c4bb7d0e1c94b1da9ccab16d7b0836f4cd18a07b6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f4f93037d79021998cf96fe5c149f2c2a7a601973386d74ab72eb51b6c8d043d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact AI Lyric Creator",
+      "description": "Write to AI Lyric Creator about a result that looks wrong, a missing feature, a plan or billing question, or a privacy request. Say what to include so it can be acted on.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "206ac34a75cd89833246c919b55d7b603600e5ba5af5460fb913f80f32177d13",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d146281e181d0612a83626cb31f534199f5381aad26f372949a3386bef71a148",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | AI Lyric Creator",
+      "description": "What AI Lyric Creator collects: form messages, account and payment records, and the text you send for a paid cloud generation. What stays on your device and how to ask for deletion.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy Policy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3c112d2d9be698dfc06cc06831b47fde4ad582b0d4c020be8b61ed24444a534b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:94be1e99bbf286fdf0c462b277eec55521f97f24ba3e9061eb3dc5aa668e66e6",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service | AI Lyric Creator",
+      "description": "The terms for using AI Lyric Creator: what the free tool and the paid plans provide, how cancelling and refunds work, and what you may do with the lyrics you write.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Service",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ec01b40b151ce8d7b10a5d678dcfd8519f358be98a88501cd17b3e831a16b5d8",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5a85970a5f49114e7c75edf6ef6bb6bfd3bd402aab653df6cfc64b0909e60b02",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy – AI Lyric Creator",
+      "description": "Which cookies AI Lyric Creator uses, what they are for, and how to remove them in your browser.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy – AI Lyric Creator",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "532fd5bef81015d520d5b4a1f5bec6136e8c64cc63e422e637a94bbe76fb96d1",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:721aa80c1a5a4944101220a2b48dacf83f50e23fa024635221037a6561c3e781",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy – AI Lyric Creator",
+      "description": "How refunds, cancellations and credits work on AI Lyric Creator paid plans, and what to send if a paid generation failed.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refund Policy – AI Lyric Creator",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d36090869e5d9577d26275dc9d9bbbacca5e95bd68dd1f7e3c395098c467d565",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b98654ea93065f9d3bc56d38813fc72a8dfc14fde14083de892ffa1b3522da40",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "about",
+      "title": "About AI Lyric Creator: Who Builds It and How It Checks",
+      "description": "Who builds AI Lyric Creator, how the tool checks every line for syllable count and rhyme, what the free draft does and does not do, and who owns the lyrics.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2027-01-01",
+      "canonical": "/about/"
+    }
+  ],
   "nav": [
-  {
-    "label": "AI Lyric Creator",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  },
-  {
-    "label": "Syllable Counter",
-    "href": "/syllable-counter/"
-  }
-],
+    {
+      "label": "AI Lyric Creator",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Syllable Counter",
+      "href": "/syllable-counter/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#f3d64a",
-  "surface": "#fffdf7",
-  "text": "#1c1b16",
-  "accent": "#1c1b16",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "",
-  "navigationModel": "",
-  "heroComposition": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "iconLanguage": "",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "",
-    "",
-    ""
-  ],
-  "typeScale": 1.3,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#f3d64a",
     "surface": "#fffdf7",
     "text": "#1c1b16",
     "accent": "#1c1b16",
-    "secondary": "#b3261e",
-    "gradient": {
-      "angle": 150,
-      "from": "#d9c044",
-      "to": "#b39e3a"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.3,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f3d64a",
+      "surface": "#fffdf7",
+      "text": "#1c1b16",
+      "accent": "#1c1b16",
+      "secondary": "#b3261e",
+      "gradient": {
+        "angle": 150,
+        "from": "#d9c044",
+        "to": "#b39e3a"
+      },
+      "font": "'Atkinson Hyperlegible', sans-serif",
+      "headingFont": "'Outfit', sans-serif"
     },
-    "font": "'Atkinson Hyperlegible', sans-serif",
-    "headingFont": "'Outfit', sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "",
-    "cards": "",
-    "tool": ""
-  },
-  "aestheticDirection": "pencil margin on a yellow legal pad",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.3
+    "variantDefaults": {
+      "hero": "",
+      "cards": "",
+      "tool": ""
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 1,
-      "ease": "cubic-bezier(0.2,0,0,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Every line counted before you sing.",
-    "lede": "Type a topic, a genre and a detail only you know; get a tagged English draft with syllables and rhymes on every line."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "pencil margin on a yellow legal pad",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.3
       },
-      {
-        "type": "hero",
-        "variant": "只渲染一行紧凑标题；该段的导语和定价链接作为工具下方的简短回答",
-        "source": "opening",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "一张白色歌纸面板：左侧三个输入与一个墨色主按钮，出结果后右侧展开歌纸，页边用铅笔手写体标音节数和押韵字母",
-        "capability": "lyric-creator"
-      },
-      {
-        "type": "tool",
-        "variant": "不单独占位：嵌在草稿歌纸里，每一行是一枚按钮，点开后在行下展开三个版本或一条付费提示",
-        "capability": "line-rewrite"
-      },
-      {
-        "type": "steps",
-        "source": "how-it-works",
-        "collapse": "stack"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "checked sheet lines：每张卡是一行歌词，标题后跟着页边的音节数和字母",
-                "source": "example"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "cards",
-                "source": "song-structure",
-                "collapse": "stack"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "source": "limits",
-        "collapse": "stack"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "source": "ownership",
-                "collapse": "stack"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "a photograph set as a sheet with a small caption below, colu"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "source": "start"
-      },
-      {
-        "type": "faq",
-        "source": "faq"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.2,0,0,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/syllable-counter/": {
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every line counted before you sing.",
+      "lede": "Type a topic, a genre and a detail only you know; get a tagged English draft with syllables and rhymes on every line."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -439,14 +353,19 @@
         },
         {
           "type": "hero",
-          "variant": "标题一行；导语作为工具下方的简短回答，带回到首页工具的链接",
+          "variant": "只渲染一行紧凑标题；该段的导语和定价链接作为工具下方的简短回答",
           "source": "opening",
           "emphasis": "lead"
         },
         {
           "type": "tool",
-          "variant": "一张白歌纸：左边大文本框与曲风下拉、Count 按钮，右边即时出现逐行标记",
-          "capability": "syllable-counter"
+          "variant": "一张白色歌纸面板：左侧三个输入与一个墨色主按钮，出结果后右侧展开歌纸，页边用铅笔手写体标音节数和押韵字母",
+          "capability": "lyric-creator"
+        },
+        {
+          "type": "tool",
+          "variant": "不单独占位：嵌在草稿歌纸里，每一行是一枚按钮，点开后在行下展开三个版本或一条付费提示",
+          "capability": "line-rewrite"
         },
         {
           "type": "steps",
@@ -454,9 +373,31 @@
           "collapse": "stack"
         },
         {
-          "type": "cards",
-          "source": "marks",
-          "collapse": "stack"
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "checked sheet lines：每张卡是一行歌词，标题后跟着页边的音节数和字母",
+                  "source": "example"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "source": "song-structure",
+                  "collapse": "stack"
+                }
+              ]
+            }
+          ]
         },
         {
           "type": "cards",
@@ -464,9 +405,30 @@
           "collapse": "stack"
         },
         {
-          "type": "cards",
-          "source": "who-its-for",
-          "collapse": "stack"
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "source": "ownership",
+                  "collapse": "stack"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "a photograph set as a sheet with a small caption below, colu"
+                }
+              ]
+            }
+          ]
         },
         {
           "type": "actions",
@@ -482,746 +444,835 @@
       ]
     }
   },
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "只渲染标题与一段导语；各档的结账按钮归入套餐卡",
-          "source": "opening",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "四张并排的套餐卡：Free、Songwriter（推荐：首月价大字、原价划线、then $7.99 a month）、S",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "prose",
-          "source": "trust"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "source": "opening",
-          "emphasis": "lead"
-        },
-        {
-          "type": "form",
-          "variant": "一张白歌纸表单，Send 为墨色主按钮，状态行在按钮下方",
-          "capability": "contact-message",
-          "children": [
-            {
-              "type": "input",
-              "label": "Your name",
-              "name": "name",
-              "required": true,
-              "inputType": "text"
-            },
-            {
-              "type": "input",
-              "label": "Email to reply to",
-              "name": "email",
-              "required": true,
-              "inputType": "email"
-            },
-            {
-              "type": "textarea",
-              "label": "Your message",
-              "name": "message",
-              "required": true
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "source": "what-to-write",
-          "collapse": "stack"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "cards",
-                  "source": "what-to-expect",
-                  "collapse": "stack"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "cards",
-                  "source": "before-you-write",
-                  "collapse": "stack"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-stays"
-        },
-        {
-          "type": "prose",
-          "source": "what-collected"
-        },
-        {
-          "type": "prose",
-          "source": "your-rights"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "the-service"
-        },
-        {
-          "type": "prose",
-          "source": "billing"
-        },
-        {
-          "type": "prose",
-          "source": "your-lyrics"
-        },
-        {
-          "type": "faq",
-          "source": "questions"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-sets-cookies"
-        },
-        {
-          "type": "prose",
-          "source": "free-tool"
-        },
-        {
-          "type": "prose",
-          "source": "your-choices"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-counts-as-delivered"
-        },
-        {
-          "type": "prose",
-          "source": "cancelling"
-        },
-        {
-          "type": "prose",
-          "source": "when-we-refund"
-        },
-        {
-          "type": "prose",
-          "source": "how-to-ask"
-        },
-        {
-          "type": "prose",
-          "source": "not-a-billing-matter"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  }
-},
-  "capabilities": [
-  {
-    "id": "contact-message",
-    "title": "Contact form",
-    "summary": "Sends the visitor's message to the site's own inbox and shows whether it was sent.",
-    "operation": "text-transform",
-    "params": {
-      "pipeline": [
-        "trim",
-        "collapse-whitespace"
-      ],
-      "sourceInput": "message"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The message, name and email go to the site's inbox and are kept until answered.",
-    "inputs": [
-      {
-        "id": "name",
-        "kind": "text",
-        "label": "Your name",
-        "required": true
-      },
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Email to reply to",
-        "required": true
-      },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "Your message",
-        "required": true
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "text",
-        "label": "Status"
-      }
-    ],
-    "states": {
-      "idle": "empty form, Send not ready: 'Add a message'",
-      "working": "Send reads 'Sending' with its own progress",
-      "success": "status line 'Sent. You will hear back at the email you gave.'",
-      "error": "status line 'Not sent. Try again or write to the inbox address shown.'",
-      "empty": "form shown"
-    },
-    "validation": [
-      {
-        "id": "message-required",
-        "rule": "message trimmed length 0",
-        "message": "Add a message"
-      },
-      {
-        "id": "email-shape",
-        "rule": "contains @ and a dot",
-        "message": "Add an email that can receive a reply"
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 20000,
-      "notes": "one message per minute"
-    },
-    "telemetry": [
-      "contact-sent"
-    ]
-  }
-],
-  "toolSpecs": [
-  {
-    "id": "lyric-creator",
-    "title": "AI Lyric Creator",
-    "jtbd": "Given a topic, a genre and one or two real details, returns a complete English lyric draft with section tags (verse, chorus, bridge), each line shown with its syllable count and rhyme marker, and lines off the genre's target syllable count",
-    "inputs": [
-      {
-        "id": "topic",
-        "kind": "text",
-        "label": "Topic",
-        "placeholder": "Missing the last bus home",
-        "required": true
-      },
-      {
-        "id": "genre",
-        "kind": "select",
-        "label": "Genre",
-        "required": true,
-        "options": [
+  "routeCompositions": {
+    "/syllable-counter/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "value": "Pop",
-            "label": "Pop"
+            "type": "nav"
           },
           {
-            "value": "Country",
-            "label": "Country"
+            "type": "hero",
+            "variant": "标题一行；导语作为工具下方的简短回答，带回到首页工具的链接",
+            "source": "opening",
+            "emphasis": "lead"
           },
           {
-            "value": "Rap",
-            "label": "Rap"
+            "type": "tool",
+            "variant": "一张白歌纸：左边大文本框与曲风下拉、Count 按钮，右边即时出现逐行标记",
+            "capability": "syllable-counter"
           },
           {
-            "value": "Rock",
-            "label": "Rock"
-          }
-        ]
-      },
-      {
-        "id": "details",
-        "kind": "text",
-        "label": "Real details (one or two, comma separated)",
-        "placeholder": "the 7 bus, Grandma's blue kettle"
-      }
-    ],
-    "output": {
-      "label": "Checked lyric draft",
-      "description": "A song sheet in the result pane [data-tool-output]: sections tagged in brackets [Verse 1], [Chorus], [Verse 2], [Bridge], [Chorus]; every line is a button [data-lyric-line]; its right margin shows the"
-    },
-    "acceptance": [
-      {
-        "id": "basic",
-        "given": {
-          "topic": "Missing the last bus home",
-          "genre": "Country",
-          "details": "the 7 bus, Grandma's blue kettle"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "[Verse"
+            "type": "steps",
+            "source": "how-it-works",
+            "collapse": "stack"
           },
           {
-            "kind": "contains",
-            "value": "[Chorus"
+            "type": "cards",
+            "source": "marks",
+            "collapse": "stack"
           },
           {
-            "kind": "contains",
-            "value": "[Bridge"
+            "type": "cards",
+            "source": "limits",
+            "collapse": "stack"
           },
           {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "rap-draft",
-        "given": {
-          "topic": "Rent due on the first",
-          "genre": "Rap",
-          "details": "a cracked phone screen"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "[Chorus"
+            "type": "cards",
+            "source": "who-its-for",
+            "collapse": "stack"
           },
           {
-            "kind": "contains",
-            "value": "[Verse"
+            "type": "actions",
+            "source": "start"
           },
           {
-            "kind": "non-empty"
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
           }
         ]
       }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The free draft runs in your browser; nothing you type is uploaded. Only a paid cloud generation sends your input to the site's server."
-  },
-  {
-    "id": "line-rewrite",
-    "title": "Line rewrite",
-    "jtbd": "When the visitor picks one line, returns three alternative lines that keep its meaning and rhyme, each shown with its syllable count and flagged if it is off the target count.",
-    "inputs": [
-      {
-        "id": "line",
-        "kind": "text",
-        "label": "Line"
-      }
-    ],
-    "output": {
-      "label": "Three alternatives",
-      "description": "Inside the draft sheet: clicking a line [data-lyric-line] expands, under that line, three alternatives [data-alt-line], each with its syllable count and a red off-target mark where due; on a free acco"
     },
-    "acceptance": [
-      {
-        "id": "pick-a-line",
-        "given": {
-          "line": "The 7 bus groans past the square"
-        },
-        "expect": [
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "kind": "non-empty"
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "只渲染标题与一段导语；各档的结账按钮归入套餐卡",
+            "source": "opening",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "四张并排的套餐卡：Free、Songwriter（推荐：首月价大字、原价划线、then $7.99 a month）、S",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "source": "trust"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
           }
-        ],
-        "actions": [
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "do": "click",
-            "target": "[data-lyric-line]",
-            "nth": [
-              0
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "source": "opening",
+            "emphasis": "lead"
+          },
+          {
+            "type": "form",
+            "variant": "一张白歌纸表单，Send 为墨色主按钮，状态行在按钮下方",
+            "capability": "contact-message",
+            "children": [
+              {
+                "type": "input",
+                "label": "Your name",
+                "name": "name",
+                "required": true,
+                "inputType": "text"
+              },
+              {
+                "type": "input",
+                "label": "Email to reply to",
+                "name": "email",
+                "required": true,
+                "inputType": "email"
+              },
+              {
+                "type": "textarea",
+                "label": "Your message",
+                "name": "message",
+                "required": true
+              }
             ]
           },
           {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "Songwriter"
+            "type": "cards",
+            "source": "what-to-write",
+            "collapse": "stack"
           },
           {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "$3.99"
-          }
-        ],
-        "setup": [
-          {
-            "toolId": "lyric-creator",
-            "acceptanceId": "basic"
-          }
-        ]
-      }
-    ],
-    "execution": "server",
-    "privacy": "upload-ephemeral",
-    "privacyNote": "Each rewrite sends the picked line to the site's server; the free draft never leaves your device."
-  },
-  {
-    "id": "syllable-counter",
-    "title": "Syllable Counter",
-    "jtbd": "Counts the syllables of every line of pasted text, shows the rhyme sound at each line end and highlights lines that differ from a target syllable count.",
-    "inputs": [
-      {
-        "id": "lines",
-        "kind": "text",
-        "label": "Your lyric, one line per row",
-        "placeholder": "I walk the empty street at night",
-        "required": true
-      },
-      {
-        "id": "genre",
-        "kind": "select",
-        "label": "Target for genre",
-        "required": true,
-        "options": [
-          {
-            "value": "Pop",
-            "label": "Pop"
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "source": "what-to-expect",
+                    "collapse": "stack"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "source": "before-you-write",
+                    "collapse": "stack"
+                  }
+                ]
+              }
+            ]
           },
           {
-            "value": "Country",
-            "label": "Country"
-          },
-          {
-            "value": "Rap",
-            "label": "Rap"
-          },
-          {
-            "value": "Rock",
-            "label": "Rock"
+            "type": "footer"
           }
         ]
       }
-    ],
-    "output": {
-      "label": "Counted lines",
-      "description": "Each pasted line becomes a row [data-counted-line] in [data-tool-output]: the line, its syllable count (CMU Pronouncing Dictionary with a heuristic fallback), a rhyme letter shared by lines with the s"
     },
-    "acceptance": [
-      {
-        "id": "checked-chorus",
-        "given": {
-          "lines": "You learned my coffee order first\nNeon on a Tuesday night\nBefore I ever said a word\nNow your name is what I order first",
-          "genre": "Pop"
-        },
-        "expect": [
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "kind": "contains",
-            "value": "8"
+            "type": "nav"
           },
           {
-            "kind": "contains",
-            "value": "7"
+            "type": "hero",
+            "emphasis": "lead"
           },
           {
-            "kind": "contains",
-            "value": "9"
+            "type": "prose",
+            "source": "what-stays"
           },
           {
-            "kind": "contains",
-            "value": "short"
+            "type": "prose",
+            "source": "what-collected"
           },
           {
-            "kind": "contains",
-            "value": "over"
+            "type": "prose",
+            "source": "your-rights"
           },
           {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "tagged-verse",
-        "given": {
-          "lines": "[Verse 1]\nI walk the empty street at night\nYou walk the empty street at night",
-          "genre": "Rock"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "[Verse 1]"
-          },
-          {
-            "kind": "contains",
-            "value": "short"
-          },
-          {
-            "kind": "contains",
-            "value": "A"
+            "type": "footer"
           }
         ]
       }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "the-service"
+          },
+          {
+            "type": "prose",
+            "source": "billing"
+          },
+          {
+            "type": "prose",
+            "source": "your-lyrics"
+          },
+          {
+            "type": "faq",
+            "source": "questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-sets-cookies"
+          },
+          {
+            "type": "prose",
+            "source": "free-tool"
+          },
+          {
+            "type": "prose",
+            "source": "your-choices"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-counts-as-delivered"
+          },
+          {
+            "type": "prose",
+            "source": "cancelling"
+          },
+          {
+            "type": "prose",
+            "source": "when-we-refund"
+          },
+          {
+            "type": "prose",
+            "source": "how-to-ask"
+          },
+          {
+            "type": "prose",
+            "source": "not-a-billing-matter"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "contact-message",
+      "title": "Contact form",
+      "summary": "Sends the visitor's message to the site's own inbox and shows whether it was sent.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "collapse-whitespace"
+        ],
+        "sourceInput": "message"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The message, name and email go to the site's inbox and are kept until answered.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name",
+          "required": true
+        },
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Email to reply to",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Status"
+        }
+      ],
+      "states": {
+        "idle": "empty form, Send not ready: 'Add a message'",
+        "working": "Send reads 'Sending' with its own progress",
+        "success": "status line 'Sent. You will hear back at the email you gave.'",
+        "error": "status line 'Not sent. Try again or write to the inbox address shown.'",
+        "empty": "form shown"
+      },
+      "validation": [
+        {
+          "id": "message-required",
+          "rule": "message trimmed length 0",
+          "message": "Add a message"
+        },
+        {
+          "id": "email-shape",
+          "rule": "contains @ and a dot",
+          "message": "Add an email that can receive a reply"
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 20000,
+        "notes": "one message per minute"
+      },
+      "telemetry": [
+        "contact-sent"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "lyric-creator",
+      "title": "AI Lyric Creator",
+      "jtbd": "Given a topic, a genre and one or two real details, returns a complete English lyric draft with section tags (verse, chorus, bridge), each line shown with its syllable count and rhyme marker, and lines off the genre's target syllable count",
+      "inputs": [
+        {
+          "id": "topic",
+          "kind": "text",
+          "label": "Topic",
+          "placeholder": "Missing the last bus home",
+          "required": true
+        },
+        {
+          "id": "genre",
+          "kind": "select",
+          "label": "Genre",
+          "required": true,
+          "options": [
+            {
+              "value": "Pop",
+              "label": "Pop"
+            },
+            {
+              "value": "Country",
+              "label": "Country"
+            },
+            {
+              "value": "Rap",
+              "label": "Rap"
+            },
+            {
+              "value": "Rock",
+              "label": "Rock"
+            }
+          ]
+        },
+        {
+          "id": "details",
+          "kind": "text",
+          "label": "Real details (one or two, comma separated)",
+          "placeholder": "the 7 bus, Grandma's blue kettle"
+        }
+      ],
+      "output": {
+        "label": "Checked lyric draft",
+        "description": "A song sheet in the result pane [data-tool-output]: sections tagged in brackets [Verse 1], [Chorus], [Verse 2], [Bridge], [Chorus]; every line is a button [data-lyric-line]; its right margin shows the"
+      },
+      "acceptance": [
+        {
+          "id": "basic",
+          "given": {
+            "topic": "Missing the last bus home",
+            "genre": "Country",
+            "details": "the 7 bus, Grandma's blue kettle"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "[Verse"
+            },
+            {
+              "kind": "contains",
+              "value": "[Chorus"
+            },
+            {
+              "kind": "contains",
+              "value": "[Bridge"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "rap-draft",
+          "given": {
+            "topic": "Rent due on the first",
+            "genre": "Rap",
+            "details": "a cracked phone screen"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "[Chorus"
+            },
+            {
+              "kind": "contains",
+              "value": "[Verse"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The free draft runs in your browser; nothing you type is uploaded. Only a paid cloud generation sends your input to the site's server."
+    },
+    {
+      "id": "line-rewrite",
+      "title": "Line rewrite",
+      "jtbd": "When the visitor picks one line, returns three alternative lines that keep its meaning and rhyme, each shown with its syllable count and flagged if it is off the target count.",
+      "inputs": [
+        {
+          "id": "line",
+          "kind": "text",
+          "label": "Line"
+        }
+      ],
+      "output": {
+        "label": "Three alternatives",
+        "description": "Inside the draft sheet: clicking a line [data-lyric-line] expands, under that line, three alternatives [data-alt-line], each with its syllable count and a red off-target mark where due; on a free acco"
+      },
+      "acceptance": [
+        {
+          "id": "pick-a-line",
+          "given": {
+            "line": "The 7 bus groans past the square"
+          },
+          "expect": [
+            {
+              "kind": "non-empty"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-lyric-line]",
+              "nth": [
+                0
+              ]
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "Songwriter"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "$3.99"
+            }
+          ],
+          "setup": [
+            {
+              "toolId": "lyric-creator",
+              "acceptanceId": "basic"
+            }
+          ]
+        }
+      ],
+      "execution": "server",
+      "privacy": "upload-ephemeral",
+      "privacyNote": "Each rewrite sends the picked line to the site's server; the free draft never leaves your device."
+    },
+    {
+      "id": "syllable-counter",
+      "title": "Syllable Counter",
+      "jtbd": "Counts the syllables of every line of pasted text, shows the rhyme sound at each line end and highlights lines that differ from a target syllable count.",
+      "inputs": [
+        {
+          "id": "lines",
+          "kind": "text",
+          "label": "Your lyric, one line per row",
+          "placeholder": "I walk the empty street at night",
+          "required": true
+        },
+        {
+          "id": "genre",
+          "kind": "select",
+          "label": "Target for genre",
+          "required": true,
+          "options": [
+            {
+              "value": "Pop",
+              "label": "Pop"
+            },
+            {
+              "value": "Country",
+              "label": "Country"
+            },
+            {
+              "value": "Rap",
+              "label": "Rap"
+            },
+            {
+              "value": "Rock",
+              "label": "Rock"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Counted lines",
+        "description": "Each pasted line becomes a row [data-counted-line] in [data-tool-output]: the line, its syllable count (CMU Pronouncing Dictionary with a heuristic fallback), a rhyme letter shared by lines with the s"
+      },
+      "acceptance": [
+        {
+          "id": "checked-chorus",
+          "given": {
+            "lines": "You learned my coffee order first\nNeon on a Tuesday night\nBefore I ever said a word\nNow your name is what I order first",
+            "genre": "Pop"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "8"
+            },
+            {
+              "kind": "contains",
+              "value": "7"
+            },
+            {
+              "kind": "contains",
+              "value": "9"
+            },
+            {
+              "kind": "contains",
+              "value": "short"
+            },
+            {
+              "kind": "contains",
+              "value": "over"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "tagged-verse",
+          "given": {
+            "lines": "[Verse 1]\nI walk the empty street at night\nYou walk the empty street at night",
+            "genre": "Rock"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "[Verse 1]"
+            },
+            {
+              "kind": "contains",
+              "value": "short"
+            },
+            {
+              "kind": "contains",
+              "value": "A"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Text counted on this page stays on your device."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "text-transform"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Text counted on this page stays on your device."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["text-transform"],"toolPromises":["Given a topic, a genre and one or two real details, returns a complete English lyric draft with section tags (verse, chorus, bridge), each line shown with its syllable count and rhyme marker, and lines off the genre's target syllable count flagged.","When the visitor picks one line, returns three alternative lines that keep its meaning and rhyme, each shown with its syllable count and flagged if it is off the target count."],"requiresAuth":true,"requiresBilling":false},
+    "toolPromises": [
+      "Given a topic, a genre and one or two real details, returns a complete English lyric draft with section tags (verse, chorus, bridge), each line shown with its syllable count and rhyme marker, and lines off the genre's target syllable count flagged.",
+      "When the visitor picks one line, returns three alternative lines that keep its meaning and rhyme, each shown with its syllable count and flagged if it is off the target count."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "436a37e90805c9dd9f7f50537decdfa17530ccdb4e6b55ebfbf559e21bfd92e7",
   "assetPlan": [
-  {
-    "path": "/images/lyric-notebook.png",
-    "subject": "A songwriter's open notebook with pencilled lyric lines and a laptop keyboard at the edge of a desk",
-    "purpose": "",
-    "alt": "An open notebook on a desk with handwritten lyric lines in pencil, a laptop keyboard beside it",
-    "source": "https://images.pexels.com/photos/8626375/pexels-photo-8626375.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/person-writing-in-notebook-8626375/",
-    "license": "pexels-license",
-    "attribution": "cottonbro studio via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "ownership",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set as a sheet at the column's width, flush with the white card beside it, with a one-line caption in grey ink under it; no frame or shadow",
-    "caption": "A draft kept on paper keeps the edits the model never made."
-  },
-  {
-    "path": "/images/entities/free.svg",
-    "subject": "Free",
-    "purpose": "",
-    "alt": "Free",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "free",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/songwriter.svg",
-    "subject": "Songwriter",
-    "purpose": "",
-    "alt": "Songwriter",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "songwriter",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/studio.svg",
-    "subject": "Studio",
-    "purpose": "",
-    "alt": "Studio",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "studio",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/credits-100.svg",
-    "subject": "100 credits",
-    "purpose": "",
-    "alt": "100 credits",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "credits-100",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/lyric-notebook.png",
+      "subject": "A songwriter's open notebook with pencilled lyric lines and a laptop keyboard at the edge of a desk",
+      "purpose": "",
+      "alt": "An open notebook on a desk with handwritten lyric lines in pencil, a laptop keyboard beside it",
+      "source": "https://images.pexels.com/photos/8626375/pexels-photo-8626375.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-writing-in-notebook-8626375/",
+      "license": "pexels-license",
+      "attribution": "cottonbro studio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "ownership",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a sheet at the column's width, flush with the white card beside it, with a one-line caption in grey ink under it; no frame or shadow",
+      "caption": "A draft kept on paper keeps the edits the model never made."
+    },
+    {
+      "path": "/images/entities/free.svg",
+      "subject": "Free",
+      "purpose": "",
+      "alt": "Free",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/songwriter.svg",
+      "subject": "Songwriter",
+      "purpose": "",
+      "alt": "Songwriter",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "songwriter",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/studio.svg",
+      "subject": "Studio",
+      "purpose": "",
+      "alt": "Studio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "studio",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credits-100.svg",
+      "subject": "100 credits",
+      "purpose": "",
+      "alt": "100 credits",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credits-100",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#f3d64a;--surface:#fffdf7;--text:#1c1b16;--accent:#1c1b16;--on-accent:#fffdf7;--secondary:#b3261e;--muted:#5a5648;--line:#1c1b16;--radius:10px;--heading:'Outfit',sans-serif;--body:'Atkinson Hyperlegible',sans-serif;--hand:'Caveat',cursive}\nhtml{background:var(--background);color:var(--text);font-family:var(--body)}\nh1,h2,h3{font-family:var(--heading);font-weight:700;line-height:1.1;text-wrap:balance}\np{text-wrap:pretty}\n.ss-tool{background:var(--surface);border-radius:14px;border:0}\n.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius);border:0;min-height:48px;font-family:var(--heading);font-weight:600;transition:background-color .2s ease-out,transform .1s ease-out}\n.ss-primary:hover{background:#000}\n.ss-primary:active{transform:scale(.98);background:#000}\n.ss-primary:focus-visible{outline:2px solid var(--on-accent);outline-offset:2px;box-shadow:0 0 0 4px var(--accent)}\n.ss-primary[aria-disabled=\"true\"],.ss-primary:disabled{opacity:.45;cursor:not-allowed}\n.ss-field-control{border:1.5px solid var(--line);border-radius:var(--radius);background:#fff;min-height:48px;color:var(--text)}\n.ss-field-control:hover{background:#fff7d6}\n.ss-field-control:focus-visible{outline:2px solid var(--accent);outline-offset:1px}\n.ss-field-control[aria-invalid=\"true\"]{border-color:var(--secondary)}\nselect.ss-field-control{appearance:none;padding-right:40px}\n.ss-select{position:relative}\n.ss-select svg{position:absolute;right:14px;top:50%;translate:0 -50%;pointer-events:none}\n.sheet .tag{font-family:var(--heading);font-weight:700;color:var(--muted)}\n.sheet .line{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:6px 10px;border-radius:8px;border:0;background:none;width:100%;text-align:left;font:inherit;color:var(--text)}\n.sheet .line:hover{background:#fff3c4}\n.sheet .line:focus-visible{outline:2px solid var(--accent);outline-offset:2px}\n.sheet .line[aria-expanded=\"true\"]{box-shadow:inset 3px 0 0 var(--accent)}\n.sheet .mark{font-family:var(--hand);font-weight:600;font-size:20px;color:var(--muted);white-space:nowrap}\n.sheet .flag{color:var(--secondary)}\n[role=\"progressbar\"]{height:6px;background:#fff3c4;border-radius:3px;overflow:hidden}\n[role=\"progressbar\"]>span{display:block;height:100%;background:var(--accent)}\n.q-link{color:var(--text);text-decoration:underline;text-underline-offset:3px;min-height:24px}\n.q-link:hover{color:var(--secondary)}\n.q-link:focus-visible{outline:2px solid var(--accent);outline-offset:2px}\n.sheet{animation:sheet-in .48s ease-out both}\n@keyframes sheet-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}\n@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
-  "qualityData": {"cloudUploads":true,"retentionDays":0,"donation":false,"uploadNotice":{"notice":"Uploaded files are used for this job only and deleted when it finishes.","optOut":""}},
+  "qualityData": {
+    "cloudUploads": true,
+    "retentionDays": 0,
+    "donation": false,
+    "uploadNotice": {
+      "notice": "Uploaded files are used for this job only and deleted when it finishes.",
+      "optOut": ""
+    }
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "contact-message",
-    "lyric-creator",
-    "line-rewrite",
-    "syllable-counter"
+    "executableCapabilityIds": [
+      "contact-message",
+      "lyric-creator",
+      "line-rewrite",
+      "syllable-counter"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap"],
   "ogImage": "/images/lyric-notebook.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Tool",
-    "links": [
-      {
-        "label": "AI Lyric Creator",
-        "href": "/"
-      },
-      {
-        "label": "Syllable Counter",
-        "href": "/syllable-counter/"
-      }
-    ]
-  },
-  {
-    "title": "Plans",
-    "links": [
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Refund Policy",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy Policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Service",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      }
+    {
+      "title": "Tool",
+      "links": [
+        {
+          "label": "AI Lyric Creator",
+          "href": "/"
+        },
+        {
+          "label": "Syllable Counter",
+          "href": "/syllable-counter/"
+        }
+      ]
+    },
+    {
+      "title": "Plans",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Refund Policy",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "AI Lyric Creator is an independent site run by its owner and is not affiliated with Suno, Udio or the CMU Pronouncing Dictionary. Drafts are written by AI; keep your own edits if you plan to release a song.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "AI Lyric Creator is an independent site run by its owner and is not affiliated with Suno, Udio or the CMU Pronouncing Dictionary. Drafts are written by AI; keep your own edits if you plan to release a song."
 }

@@ -20,7 +20,7 @@ export default function SyllableCounterTool({ t, initial, initialGenre, sample }
   const [runText, setRunText] = useState(initial);
   const genre = GENRES.find((g) => g.id === genreId) ?? null;
   const rows = useMemo<Row[]>(
-    () => analyseLines(runText, genre ? genreTarget(genre.id) : 0).map((l) => ({ ...l, tag: l.tag ? l.tag.slice(1, -1) : null })),
+    () => analyseLines(runText, genre ? genreTarget(genre.id) : 0),
     [runText, genre],
   );
   const counted = rows.filter((r) => !r.tag);
