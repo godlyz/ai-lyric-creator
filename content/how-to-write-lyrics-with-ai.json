@@ -1,0 +1,109 @@
+{
+  "title": "How to Write Song Lyrics with AI: Same-Day Workflow",
+  "description": "A same-day workflow for writing song lyrics with AI: generate a draft from a real detail, check every line's syllables, and fix flagged lines before you publish.",
+  "h1": "How to Write Song Lyrics with AI: A Same-Day Workflow",
+  "heroText": "You have a topic and a beat in your head and no words yet. This page is a working process you can finish today, not a list of loose tips: five steps, each with a real example. What the AI can do here: write a complete draft with section tags, count syllables line by line, mark the rhymes, flag the lines that miss the beat, and rewrite a single stubborn line three ways. What it can't: it doesn't make the music, it can't promise every rhyme lands naturally, and the clichés it still produces are yours to catch. Work the steps in order and you'll go from blank page to a checked, human-edited lyric in one sitting.",
+  "ctas": [
+    {
+      "label": "Open the lyric generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Check your syllables",
+      "href": "/syllable-counter/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "step-1-topic-and-detail",
+      "title": "Step 1: pick a topic and one real detail",
+      "body": "Any honest guide to how to write song lyrics with AI starts before the tool, at the input. A bare topic pulls a bare draft: ask a generator for a song about \"heartbreak\" and it reaches for the same rain-on-the-window lines every machine has written. A real detail pulls something specific. \"Heartbreak\" is a subject; \"the chipped mug I kept from your kitchen\" is a song. A street, a time of day, a habit, an object from the room you're sitting in — one concrete thing gives the generator texture to build around, and it gives you lines no cliché could fake.\n\nThat is why the [generator on the AI Lyric Creator home page](/) asks for exactly this: a topic, a genre, and a real detail it won't run without. If you've read other advice on how to write lyrics with AI, this is the one habit worth keeping from all of it. The detail is the fastest fix for lyrics that sound machine-written, and everything else in this workflow builds on what you type here.",
+      "items": [
+        {
+          "title": "Weak input vs. strong input",
+          "body": "Weak: topic \"summer ending\", detail left blank. Strong: topic \"summer ending\", genre \"indie folk\", detail \"the town pool closed for the season the week we did\". The second hands the generator a scene to open with, an object to come back to in the chorus, and a rhyme world — pool, season, gate, chlorine — that generic summer lines never touch."
+        }
+      ]
+    },
+    {
+      "id": "step-2-generate-draft",
+      "title": "Step 2: generate a full draft",
+      "body": "Open the [home page generator](/), type your topic, choose a genre, and put your real detail in its field, then generate. What comes back is a complete lyric with section tags — [Verse 1], [Chorus], [Verse 2], [Bridge] — so a music tool can map the structure later, and so you can see at a glance which part is doing which job.\n\nThis is the step where how to write song lyrics with AI stops being advice and becomes a repeatable move: detail in, draft out, and everything after is editing. The draft below is AI-generated, from a real run of the live tool on its current version, using the input shown. Run the same input yourself and treat any differences as a normal variation between runs.",
+      "items": [
+        {
+          "title": "The input",
+          "body": "Topic: moving out of a rented room. Genre: indie folk. Real detail: the tape marks on the wall where the posters hung."
+        },
+        {
+          "title": "The draft (AI-generated)",
+          "body": "[Verse 1]\nTape marks on the wall where the posters hung\nBoxes by the door, half of them full\nThe heater ticks along, losing the fight\nTen months of mornings in thin cotton wool\n\n[Chorus]\nSo here's to the room that put up with me\nTo tape marks and cold tea and a stubborn key\nI'll keep the low hum the radiator gave\nAnd thank the thin walls for the sleep they saved\n\n[Verse 2]\nThe new place is closer to the night bus\nThe landlord says the pipes all sing at night\nI'll count on fingers what the rent will cost\nAnd I'll tape my good posters back up tight\n\n[Bridge]\nNew tape and new walls, the same three posters\nSame songs, new light through a different blind\n\n[Final Chorus]\n\nNotice what the detail did: the tape marks come back in verse one and again in the chorus, so the song has an image that returns — the thing that makes a chorus feel designed rather than assembled."
+        }
+      ]
+    },
+    {
+      "id": "step-3-check-syllables",
+      "title": "Step 3: read the syllable and rhyme check line by line",
+      "body": "Checking is half of how to write song lyrics with AI — it's what separates a lyric tool from pasting a chatbot answer into your notes. Alongside the draft, every line carries its syllable count and a rhyme letter: the same letter marks lines that rhyme with each other, a dash marks a line that rhymes with nothing, and any line that stands out from the song's own line length gets flagged.\n\nIn this draft the lines mostly land on ten syllables, so two lines stand out immediately — you'll fix both in the next step. Counting is the least glamorous part of the AI songwriting process, and the one most often skipped. To reproduce the check yourself, take any line to the [syllable counter](/syllable-counter/): paste one line, read its count, write it next to the line, move down. It's a slow way to catch a nine-syllable line hiding in an even verse, and it's the same method the tool applies to the whole draft at once.",
+      "items": [
+        {
+          "title": "The same draft, checked",
+          "body": "Verse 1\nTape marks on the wall where the posters hung — 10, rhyme –\nBoxes by the door, half of them full — 9, rhyme A (flagged: one short)\nThe heater ticks along, losing the fight — 10, rhyme –\nTen months of mornings in thin cotton wool — 10, rhyme A\n\nChorus\nSo here's to the room that put up with me — 10, rhyme B\nTo tape marks and cold tea and a stubborn key — 11, rhyme B (flagged: one over)\nI'll keep the low hum the radiator gave — 10, rhyme C\nAnd thank the thin walls for the sleep they saved — 10, rhyme C\n\nVerse 2\nThe new place is closer to the night bus — 10, rhyme –\nThe landlord says the pipes all sing at night — 10, rhyme D\nI'll count on fingers what the rent will cost — 10, rhyme –\nAnd I'll tape my good posters back up tight — 10, rhyme D\n\nBridge\nNew tape and new walls, the same three posters — 10\nSame songs, new light through a different blind — 10\n\nReading it: letters pair the rhymes (A with A, B with B), dashes mark unrhymed lines, and exactly two lines came back flagged."
+        }
+      ]
+    },
+    {
+      "id": "step-4-fix-flagged-lines",
+      "title": "Step 4: fix the flagged lines, before and after",
+      "body": "A first draft that misses the count somewhere is the tool working, not failing — the flag exists so the miss reaches you before a melody does. Clicking a flagged line offers three alternatives for that line alone, each keeping the line's meaning while landing on the count. You can take one as-is, blend it with your own words, or use it as a nudge toward a rewrite of your own; either way, run the fixed line back through the [syllable counter](/syllable-counter/) to confirm the new number before you commit it.\n\nHere are the two flagged lines from the example with their fixes. Expect this whenever you work out how to write song lyrics with AI: the count moves in single syllables, and single syllables are easy to trade once you can see them.",
+      "items": [
+        {
+          "title": "Fix 1 — the verse line one syllable short",
+          "body": "Before: \"Boxes by the door, half of them full\" — 9 syllables, flagged.\nAfter: \"Boxes by the doorway, half of them full\" — 10 syllables. The door became the doorway: the picture survives and the line fits.\nOne of the three alternatives went further — \"Boxes by the door and none of them full\", 10 syllables — the same count with a bleaker joke in it. Pick the one you'd actually sing."
+        },
+        {
+          "title": "Fix 2 — the chorus line one syllable over",
+          "body": "Before: \"To tape marks and cold tea and a stubborn key\" — 11 syllables, flagged.\nAfter: \"To tape marks, cold tea and a stubborn key\" — 10 syllables. One \"and\" drops, the list tightens, and the rhyme with \"put up with me\" holds.\nAnother acceptable alternative: \"To tape marks, cold mugs and a stubborn key\", 10 syllables, if you'd rather have the mugs. The chorus is the last place to leave an overlong line, because it's the part people repeat."
+        }
+      ]
+    },
+    {
+      "id": "step-5-final-human-pass",
+      "title": "Step 5: make your own pass before you publish",
+      "body": "The last step of how to write song lyrics with AI is the one no checker can do: read the fixed draft as a person and change what only a person notices. Three habits, in order.\n\nSweep the clichés. The syllable and rhyme check sees counts, not worn-out phrases — lines about hearts on sleeves, rain on windows or roads not taken will pass every test and still sink the song. If a line is one you've heard in three other songs, replace the image with something from your detail.\n\nRead it aloud against a beat. Hum the melody or clap the tempo and speak the lines over it. Counts can be right and rhythms still wrong; your mouth catches what arithmetic misses.\n\nKeep a record of your edits. Save the draft you started from and the draft you finished with, and note the lines you changed. If your aim is to write a song with AI end to end, this record is your half of the AI songwriting process — it's what turns a generator's draft into a lyric you can defend, and it's the version you export and take to your music tool.",
+      "items": [
+        {
+          "title": "Before you publish",
+          "body": "Your publish-ready version is the one you've read aloud, de-clichéd and counted one last time. This closing habit is why how to write song lyrics with AI works as a same-day process rather than a slot machine. Keep the section tags when you export — they're what a music tool reads to build the structure — and keep your edit record with the finished file."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-drafts",
+      "title": "When the draft still isn't right: three fixes",
+      "body": "Some drafts come back and something is off even after you've fixed every flagged line. Troubleshooting is a normal part of how to write song lyrics with AI — the tool hands you a checked draft, and these are the moves that carry it the rest of the way.\n\n**Your detail was a category, not a picture.** A draft that feels generic almost always traces back to the input. “Work stress” is a category; “the last coffee of a long shift, laptop still open on the kitchen table” is a picture the generator can lean on. If a verse could belong to anyone, sharpen your detail until it couldn't, and regenerate. The tool can only be as specific as you were first.\n\n**The rhymes are flagged but the syllables are fine.** When the counts pass and a rhyme pair still gets marked — “hurt” paired with “word,” say — you have two moves. Regenerate that line and pick a different ending from the alternatives you met in Step 4, or swap the weaker word yourself. A marked rhyme means the letter pattern says the pair should chime and the checker can't hear it; keep the stronger image and let the other line move.\n\n**Every count passes but a line still sings wrong.** The checker counts syllables; it can't tell you where the stress lands. Read the verse out loud, at the speed of your beat. If a word trips where it should glide, reorder the phrase — “down the long road walking” becomes “walking down the long road” — until the stresses fall where your melody wants them.\n\n**You disagree with a count.** Counters disagree with each other at the edges (“fire” is one syllable or two, depending on who's singing). If a count looks wrong, check the line yourself with the site's [syllable counter](/syllable-counter/) and trust your ear over either number.\n\nOne last limitation worth naming: if the same snag keeps returning across drafts — every draft hedges, or every rhyme leans on the same few pairs — that's a habit you can out-plan. Note it, feed the generator a sharper detail next time, and spend your human pass where the habit shows up most."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can AI write a whole song?",
+      "answer": "Not here, and not with a lyrics tool alone. AI Lyric Creator writes words only — verses, choruses, a bridge — with no melody, vocals or audio. To finish a track, you take the finished lyric to a music tool such as Suno."
+    },
+    {
+      "question": "Does the rhyme always work?",
+      "answer": "No. The checker marks which lines rhyme and which lines miss the syllable count, but it can't judge whether a rhyme sounds graceful. Near-rhymes and forced pairs still need your ear — that's what step five is for."
+    },
+    {
+      "question": "Is it free to try?",
+      "answer": "Yes. You can try the generator without an account. What the free trial includes and what the paid plans add is laid out on the [pricing page](/pricing/)."
+    },
+    {
+      "question": "Can I use the lyrics in Suno?",
+      "answer": "Yes. Copy the draft or export it as plain text and paste it into Suno's custom lyrics field, keeping the [Verse]/[Chorus] tags so Suno maps your sections correctly."
+    },
+    {
+      "question": "Do I own the result?",
+      "answer": "The drafts are yours to edit and keep. For commercial use, a commercial license comes with the paid plans — the [pricing page](/pricing/) lists what each plan includes."
+    }
+  ]
+}

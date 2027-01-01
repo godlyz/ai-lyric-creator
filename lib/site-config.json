@@ -249,6 +249,17 @@
       "navLabel": "About",
       "lastModified": "2027-01-01",
       "canonical": "/about/"
+    },
+    {
+      "path": "/how-to-write-lyrics-with-ai/",
+      "contentKey": "how-to-write-lyrics-with-ai",
+      "role": "guide",
+      "title": "How to Write Song Lyrics with AI: Same-Day Workflow",
+      "description": "A same-day workflow for writing song lyrics with AI: generate a draft from a real detail, check every line's syllables, and fix flagged lines before you publish.",
+      "index": true,
+      "navLabel": "Write lyrics with AI",
+      "lastModified": "2027-01-01",
+      "canonical": "/how-to-write-lyrics-with-ai/"
     }
   ],
   "nav": [
@@ -263,6 +274,10 @@
     {
       "label": "Syllable Counter",
       "href": "/syllable-counter/"
+    },
+    {
+      "label": "Write lyrics with AI",
+      "href": "/how-to-write-lyrics-with-ai/"
     },
     {
       "label": "About",
@@ -1219,6 +1234,10 @@
         {
           "label": "Syllable Counter",
           "href": "/syllable-counter/"
+        },
+        {
+          "label": "Write lyrics with AI",
+          "href": "/how-to-write-lyrics-with-ai/"
         }
       ]
     },

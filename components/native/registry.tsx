@@ -13,6 +13,7 @@ import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
 import SyllableCounterPage from "./SyllableCounterPage";
 import TermsPage from "./TermsPage";
+import HowToWriteLyricsWithAiPage from "./HowToWriteLyricsWithAiPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -33,6 +34,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
   "/syllable-counter/": SyllableCounterPage,
+  "/how-to-write-lyrics-with-ai/": HowToWriteLyricsWithAiPage,
   "/terms/": TermsPage,
 };
 
