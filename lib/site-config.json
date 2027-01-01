@@ -1286,6 +1286,7 @@
     }
   ],
   "footerNote": "AI Lyric Creator is an independent site run by its owner and is not affiliated with Suno, Udio or the CMU Pronouncing Dictionary. Drafts are written by AI; keep your own edits if you plan to release a song.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1295,6 +1296,11 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-Z2V9Q61R9S"
+    "ga4": "G-Z2V9Q61R9S",
+    "gtm": "GTM-KKL9DRTC",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "ailyriccreator.com"
+    }
   }
 }
