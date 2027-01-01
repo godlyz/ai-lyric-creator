@@ -151,6 +151,37 @@ async function handleExport(request, env, body, accountId) {
   return json({ exportId, format, text });
 }
 
+// First-party measurement storage: one row per delivered browser event.
+// Server-only names (checkout/purchase/refund settlement, trial_task) are the
+// server's own writes with evs_ ids — a page may never claim them, so they are
+// refused here rather than stored under a browser-supplied name.
+const SERVER_ONLY_EVENTS = new Set(["checkout_started", "checkout_completed", "checkout_error", "purchase", "refund", "paid_task", "trial_task"]);
+const EVENT_NAME = /^[a-z][a-z0-9_]{0,39}$/;
+
+async function handleEvent(request, env) {
+  const body = await readJson(request);
+  const name = typeof body?.name === "string" ? body.name.trim() : "";
+  if (!EVENT_NAME.test(name)) return json({ ok: false, error: "invalid_event" }, 400);
+  if (SERVER_ONLY_EVENTS.has(name)) return json({ ok: false, error: "server_only_event" }, 400);
+  if (!env.DB) return json({ ok: false, error: "not_connected" }, 503);
+  const eventPath = typeof body?.path === "string" && body.path ? body.path.slice(0, 200) : "/";
+  let props = "{}";
+  if (body?.props && typeof body.props === "object" && !Array.isArray(body.props)) {
+    try { props = JSON.stringify(body.props).slice(0, 2000); } catch { props = "{}"; }
+  }
+  const sid = typeof body?.sid === "string" ? body.sid.slice(0, 64) : "";
+  const bytes = crypto.getRandomValues(new Uint8Array(8));
+  const id = "evt_" + Array.from(bytes, (n) => n.toString(16).padStart(2, "0")).join("");
+  try {
+    await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?,?,?,?,?,?)")
+      .bind(id, name, eventPath, props, new Date().toISOString(), sid).run();
+  } catch (error) {
+    console.warn("event_not_stored", String(error?.message ?? error).slice(0, 120));
+    return json({ ok: false, error: "not_stored" }, 503);
+  }
+  return json({ ok: true, id }, 202);
+}
+
 async function handleContact(request, env) {
   const body = await readJson(request);
   const email = String(body?.email ?? "").trim(), message = String(body?.message ?? "").trim();
@@ -172,12 +203,7 @@ export async function handleSiteApi(request, env, ctx) {
   const sameOrigin = (request.headers.get("Origin") ?? url.origin) === url.origin || (request.headers.get("Sec-Fetch-Site") ?? "same-origin") === "same-origin" || (request.headers.get("Sec-Fetch-Site") ?? "") === "none";
   if (method === "POST" && !sameOrigin) return json({ error: "cross_site_refused" }, 403);
 
-  if (path === "/api/_site/events" && method === "POST") {
-    const body = await readJson(request);
-    if (!body || typeof body.name !== "string") return json({ ok: false }, 400);
-    // Aggregate mode: nothing identified is kept, the event is acknowledged only.
-    return json({ ok: true }, 202);
-  }
+  if (path === "/api/_site/events" && method === "POST") return handleEvent(request, env);
   if (path === "/api/_site/contact" && method === "POST") return handleContact(request, env);
 
   if (path === "/api/generate" || path === "/api/rewrite" || path === "/api/export") {
