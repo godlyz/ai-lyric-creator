@@ -1,7 +1,7 @@
 "use client";
 import { rewriteLine } from "@/lib/lyrics/rewrite";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { ToolFrame, Fields, Field, PrimaryAction } from "@/components/Layout";
 import type { UiStrings } from "@/lib/ui-strings";
 import { fill } from "@/lib/ui-strings";
@@ -13,7 +13,6 @@ import { countSyllables } from "@/lib/lyrics/syllables";
 type Props = { t: UiStrings; sample: { topic: string; genre: string; details: string }; freeAccount: boolean };
 
 type Sheet = { tag: string | null; text: string; id: number };
-type Phase = { label: string; share: number };
 
 export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   const [topic, setTopic] = useState("");
@@ -21,7 +20,6 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   const [details, setDetails] = useState("");
   const [sheet, setSheet] = useState<Sheet[]>([]);
   const [shown, setShown] = useState(0);
-  const [phase, setPhase] = useState(0);
   const [state, setState] = useState<"idle" | "working" | "success" | "error">("idle");
   const [seed, setSeed] = useState(1);
   const [history, setHistory] = useState<Sheet[][]>([]);
@@ -34,45 +32,26 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   const [status, setStatus] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const topicRef = useRef<HTMLInputElement>(null);
-  const timers = useRef<number[]>([]);
   const opRef = useOperationTag();
   const genre = isGenre(genreId) ? genreId : "Pop";
   const target = genreTarget(genre);
   const ready = topic.trim().length > 0;
   const total = sheet.length;
 
-  useEffect(() => () => timers.current.forEach((id) => window.clearTimeout(id)), []);
-
-  // The draft arrives section by section: the visitor watches the sheet fill where it lands.
+  // The whole draft lands in one paint: the result pane never shows a half-written sheet.
   function run() {
     if (!ready) {
       topicRef.current?.focus();
       return;
     }
     const lines = writeDraft(topic, genre, details, seed + topic.length + details.length).lines;
-    const withIds = lines.map((l, i) => ({ ...l, id: i }));
-    timers.current.forEach((id) => window.clearTimeout(id));
-    setSheet(withIds);
-    setShown(0);
+    setSheet(lines.map((l, i) => ({ ...l, id: i })));
+    setShown(lines.length);
     setSelected(null);
     setAlts(null);
     setLineError(null);
     setHistory([]);
-    setState("working");
-    const sections: number[] = [];
-    withIds.forEach((l, i) => l.tag && sections.push(i));
-    if (!sections.includes(0)) sections.unshift(0);
-    const last = withIds.length;
-    const stops = [...sections, last];
-    setPhase(0);
-    stops.forEach((stop, index) => {
-      const id = window.setTimeout(() => {
-        setShown(stop);
-        setPhase(index + 1);
-        if (index === stops.length - 1) setState("success");
-      }, 220 * (index + 1));
-      timers.current.push(id);
-    });
+    setState("success");
   }
 
   function again() {
@@ -167,11 +146,6 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
     );
   }
 
-  const phaseLabels: Phase[] = [];
-  sheet.forEach((l) => l.tag && phaseLabels.push({ label: l.tag, share: 0 }));
-  const phases = Math.max(1, phaseLabels.length);
-  const progress = state === "working" ? Math.min(100, Math.round((phase / phases) * 100)) : 0;
-  const currentPhase = phaseLabels[Math.min(phase, phases - 1)]?.label ?? "";
   const analysed = state === "success" ? analyseDraft(sheet.map((l) => l.text), genre) : [];
 
   const visible = sheet.slice(0, shown);
@@ -223,21 +197,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
             </Field>
           </Fields>
           <div className="al-start">
-            {state === "working" ? (
-              <div
-                className="al-progress"
-                role="progressbar"
-                aria-label={t.lcProgress}
-                aria-valuemin={0}
-                aria-valuemax={100}
-                aria-valuenow={progress}
-              >
-                <span className="al-progress-bar" style={{ width: `${progress}%` }} />
-                <span className="al-progress-text">
-                  {fill(t.lcWorking, { section: currentPhase })}
-                </span>
-              </div>
-            ) : (
+            {
               <PrimaryAction
                 data-tool-run="lyric-creator"
                 data-jtbd-action
@@ -248,7 +208,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
               >
                 {state === "success" ? t.lcAgain : t.lcStart}
               </PrimaryAction>
-            )}
+            }
             <button
               type="button"
               className="al-link"
