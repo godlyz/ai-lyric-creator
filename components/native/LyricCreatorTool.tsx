@@ -143,7 +143,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
     setStatus(null);
     try {
       // Plain-text export is built in the browser; nothing is uploaded.
-      const text = sheet.map((l) => (l.tag ? l.tag : l.text)).join("\n") + "\n";
+      const text = sheet.map((l) => (l.tag ? `[${l.tag}]` : l.text)).join("\n") + "\n";
       const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
@@ -157,7 +157,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   }
 
   function copy() {
-    const text = sheet.map((l) => (l.tag ? l.tag : l.text)).join("\n");
+    const text = sheet.map((l) => (l.tag ? `[${l.tag}]` : l.text)).join("\n");
     navigator.clipboard?.writeText(text).then(
       () => {
         setCopied(true);
@@ -168,7 +168,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
   }
 
   const phaseLabels: Phase[] = [];
-  sheet.forEach((l) => l.tag && phaseLabels.push({ label: l.tag.slice(1, -1), share: 0 }));
+  sheet.forEach((l) => l.tag && phaseLabels.push({ label: l.tag, share: 0 }));
   const phases = Math.max(1, phaseLabels.length);
   const progress = state === "working" ? Math.min(100, Math.round((phase / phases) * 100)) : 0;
   const currentPhase = phaseLabels[Math.min(phase, phases - 1)]?.label ?? "";
@@ -278,7 +278,7 @@ export default function LyricCreatorTool({ t, sample, freeAccount }: Props) {
                 {visible.map((l, i) =>
                   l.tag ? (
                     <li key={l.id} className="al-tag">
-                      {l.tag}
+                      [{l.tag}]
                     </li>
                   ) : (
                     <li key={l.id} className="al-line" data-lyric-line data-syllables={state === "success" ? analysed[i]?.syllables : undefined}>
