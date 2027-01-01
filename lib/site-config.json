@@ -1294,7 +1294,12 @@
       "payment_platform"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
-    "ga4": "G-Z2V9Q61R9S"
+    "ga4": "G-Z2V9Q61R9S",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "ailyriccreator.com"
+    }
   }
 }
