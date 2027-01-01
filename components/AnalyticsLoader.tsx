@@ -39,8 +39,11 @@ export default function AnalyticsLoader({ tags }: { tags?: AnalyticsTags }) {
 
     if (tags.ga4) {
       w.dataLayer = w.dataLayer || [];
-      w.gtag = function gtag(...args: unknown[]) {
-        w.dataLayer!.push(args);
+      // gtag must push its arguments object itself. A rest parameter pushes a
+      // plain array, which gtag.js ignores — the script loads but GA4 records
+      // nothing (BPM Finder, 2026-12-07).
+      w.gtag = function () {
+        w.dataLayer!.push(arguments);
       };
       w.gtag("js", new Date());
       w.gtag("config", tags.ga4);
@@ -56,11 +59,11 @@ export default function AnalyticsLoader({ tags }: { tags?: AnalyticsTags }) {
     if (tags.clarity) {
       w.clarity =
         w.clarity ||
-        ((...args: unknown[]) => {
+        function () {
           const fn = w.clarity as ((...a: unknown[]) => void) & { q?: unknown[] };
           fn.q = fn.q || [];
-          fn.q.push(args);
-        });
+          fn.q.push(arguments);
+        };
       add({ src: `https://www.clarity.ms/tag/${encodeURIComponent(tags.clarity)}` });
     }
 
