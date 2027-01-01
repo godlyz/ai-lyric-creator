@@ -1,7 +1,7 @@
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageSections } from "@/components/site/PageSections";
 import SyllableCounterTool from "@/components/native/SyllableCounterTool";
-import { HeroTool } from "@/components/Layout";
+import { HeroTool, Section } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { SiteConfig } from "@/lib/site-config";
 import type { PageContent } from "@/lib/content";
@@ -22,6 +22,9 @@ export default function SyllableCounterPage({ content, config }: Props) {
           <SyllableCounterTool t={t} initial="" initialGenre="" sample={SAMPLE} />
         </HeroTool>
         <PageSections content={content} t={t} />
+        <Section id="lyrics-guide" band>
+          <p>Counting single lines is one step of a finished song. The guide <a href="/how-to-write-lyrics-with-ai/">How to Write Song Lyrics with AI: A Same-Day Workflow</a> walks this same draft through generating, counting and fixing every flagged line before you publish.</p>
+        </Section>
       </main>
       <SiteFooter config={config} />
     </>
