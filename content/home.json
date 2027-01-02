@@ -26,7 +26,7 @@
         },
         {
           "title": "Read the margin",
-          "body": "Every line carries a pencil-grey syllable count and a rhyme letter. The letters repeat where line endings share a sound, so the sheet shows your rhyme scheme at a glance."
+          "body": "Every line carries a pencil-grey syllable count and a rhyme letter. The letters repeat where line endings share a sound, so the sheet shows your rhyme scheme at a glance. Lines you wrote somewhere else get the same check on the [syllable counter, which counts the syllables in every line you paste](/syllable-counter/)."
         },
         {
           "title": "Fix the flagged lines",
@@ -54,6 +54,21 @@
         {
           "title": "Now your name is what I order first",
           "body": "9 syllables, marked A: flagged 1 over. Sung quickly it can still work, which is why the flag is a prompt and not a verdict."
+        }
+      ]
+    },
+    {
+      "id": "rap",
+      "title": "AI lyric generator for rap",
+      "body": "Rap sets the strictest count of the four genres: a rap line aims at 12 syllables, because the bar gives each line the same room, and a line that runs long pushes every line after it off the beat. An AI lyric creator is a tool that writes verse, chorus and bridge text from a topic, a genre and a detail you give it, and prints a syllable count and a rhyme letter beside each line instead of handing over an unchecked block — the one on this page runs free in your browser and needs no account. Lines that miss the Rap target are flagged beside their count, and lines whose endings share a sound carry the same letter. Here is a couplet in the Rap genre, checked by the counter behind this page:",
+      "items": [
+        {
+          "title": "Sixteen bars deep and the tape still keeps rolling clean",
+          "body": "12 syllables, rhyme A — on the Rap target."
+        },
+        {
+          "title": "Pen on the diner napkin till the hook lands mean",
+          "body": "12 syllables, rhyme A — \"clean\" and \"mean\" share their ending sound, so both lines carry the same letter, and neither line is flagged."
         }
       ]
     },
